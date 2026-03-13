@@ -1,0 +1,10 @@
+# One URL per line. Lines starting with # are ignored.
+# People search examples:
+https://www.linkedin.com/search/results/people/?keywords=CEO%20fitness%20Russia
+https://www.linkedin.com/search/results/people/?keywords=Founder%20fitness%20club%20Russia
+https://www.linkedin.com/search/results/people/?keywords=CFO%20fitness%20Russia
+https://www.linkedin.com/search/results/people/?keywords=Head%20of%20Product%20fitness%20Russia
+
+# Company search examples:
+https://www.linkedin.com/search/results/companies/?keywords=fitness%20club%20Russia
+https://www.linkedin.com/search/results/companies/?keywords=gym%20Russia

@@ -19,7 +19,6 @@ Parser reads collected files and builds JSON contacts.
 - `run_pipeline.bat` - one-click Windows collector + parser
 - `run_pipeline.sh` - one-click macOS / Linux collector + parser
 - `run.command` - macOS double-click full pipeline start
-
 ## 1) Setup
 
 ### macOS / Linux
@@ -64,6 +63,7 @@ If it cannot detect an executable, it falls back to a Playwright bundled browser
 ### Option A: collect from LinkedIn search URL
 
 ```bash
+python src/collector.py \
 python src/collector.py \
   --search-url "https://www.linkedin.com/search/results/people/?keywords=Founder%20fitness%20club" \
   --search-pages 10 \
@@ -147,6 +147,7 @@ Notes:
 ## 4) Run Parser
 
 ```bash
+python src/parser.py \
 python src/parser.py \
   --segment "fitness centers Russia" \
   --profile-html-dir samples/profiles/html \
