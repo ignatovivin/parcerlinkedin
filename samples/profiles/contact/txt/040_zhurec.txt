@@ -1,0 +1,580 @@
+0 уведомлений
+Контактные сведения
+
+Профиль участника Zhanara
+
+linkedin.com/in/zhurec
+
+День рождения
+
+19 июля
+
+Контакт установлен
+
+15 янв. 2025 г.
+
+Перейти к основному контенту
+Не удаётся отправить сообщение по одному из ваших адресов эл. почты. Обновите или подтвердите свой адрес эл. почты. Подробнее
+Главная
+Сеть
+Вакансии
+Сообщения
+21
+Уведомления
+Профиль
+Для бизнеса
+
+Zhanara Zhuma
+
+HR & People Ops | Recruiting Strategy | HR Analytics | AI in HR
+
+Отправить сообщение
+Zhanara Zhuma
+
+· 1-й
+
+HR & People Ops | Recruiting Strategy | HR Analytics | AI in HR
+
+Казахстан
+
+·
+
+Контактные сведения
+
+Более 500 контактов 
+
+Max, Митя и еще 3 общих контакта
+
+Отправить сообщение
+Общие сведения
+
+HR & People Operations professional with experience scaling recruiting and people processes in high-growth tech and crypto environments.
+Expertise in technical hiring, HR infrastructure, and recruiting analytics.
+Built structured hiring frameworks, onboarding systems, and HR data dashboards used by leadership for workforce planning and operational
+decisions. Introduced AI-enabled automation into HR workflows to improve efficiency and scalability.
+Known for connecting people, processes, and data to build measurable HR practices that support company growth.
+
+Tg: @zhhrbp
+… развернуть
+
+Основные навыки
+
+Global Talent Acquisition • HR Analytics • HR Project Management • HR Product Management  • Global HR Leadership
+
+Рекомендовано
+
+Публикация
+
+Недавно была конференция TechRec GenAI в рекрутменте и HR. 
+
+Только руки дошли сделать выводы и поделиться тем, что удалось внедрить после конфы (постов будет несколько). 
+
+Начну с трендов и цифр…
+
+▫️ИИ в рекрутинге и HR перестал быть экспериментом, он стал нормой рынка.
+И то, что ещё год назад казалось “инструментами для продвинутых”, сегодня становится стандартом.
+78% компаний уже используют ИИ (год назад 55%)
+Компании строят вокруг ИИ устойчивые процессы, а HR-функция становится частью технологического ландшафта компании. 
+Большие работодатели уже переходят от экспериментов к масштабированию.
+
+▫️Поведение кандидатов изменилось радикально и рынок уже не выдерживает ручного рекрутинга. 
+И если раньше рекрутинг упирался в поиск, то теперь он упирается в скорость реакции и способность обрабатывать объём.
+По данным Qooqa:
+✅46% кандидатов отвечают после 18:00;
+✅25% в выходные;
+✅руководители охотнее отвечают в холодном поиске (50,7%).
+
+Я помню как переходили от звонков к сообщениям в мессенджерах, так как кандидаты не хотели брать трубки….
+
+Мы уже внедрили ИИ ассистента в HeadHunter для разбора откликов, и используем инструменты для асинхронного интервью.  ИИ закрывает эти невидимые смены, где кандидаты активны, а рекрутер физически не может ответить.
+
+▫️Эффективность уже измерили. 
+Анастасия Лоскутова (HR в МТС) привела цифры внедрений 
+✅время обработки резюме cнизилось на 70%
+✅на 50% сократилось время на скрининг
+✅повышение отклика с 60-65% до 80-90% благодаря персональным письмам,
+учитывающим опыт кандидата и
+требования вакансии
+✅time-to-hire снизился на 30% при настройке бота на всех этапах
+
+▫️На практике я вижу, что кандидаты все еще неохотно проходят ИИ скрины. У меня отваливаются около 50-60% сейчас. 
+Часть кандидатов просто не заходит или пишут, что принципиально не хотят проходить интервью с ИИ. 
+И это важный момент, который, как мне кажется, стоит проговаривать кандидатам честно: ИИ в найме необратим. И лучше адаптироваться сейчас, чем сопротивляться до последнего ✅
+
+И главное: внедрение ИИ  это не про поставили инструмент
+Это повторялось у всех спикеров:
+95% проектов проваливаются не из-за технологий, а из-за культуры, процессов и отсутствия владельца изменений.
+И об этом, о подводных камнях внедрения, о сопротивлении, ошибках и том, что действительно важно я хочу написать отдельно.
+
+После конференции у меня всё больше ощущение, что мы  на переломном этапе. ИИ уже здесь, рынок меняется, роли трансформируются.
+
+И сейчас не время выбирать между “за/против ИИ”  сейчас время учиться работать с ним осознанно.
+
+Мой тг канал 👇
+https://t.me/aiaihrcapitan
+welcome
+
+AIAI, HR Captain!
+
+t.me
+
+8
+
+Публикация
+
+From what I’m seeing in HR today, the more we adopt a product mindset, the stronger our processes become.
+
+In HR, almost every process is a project, just without the project team.
+Someone on the team pulls it alongside their day-to-day ops.
+We test hypotheses when we have time. We implement things based on “it worked at my last company.” We launch, forget, and only revisit when someone complains.
+That's why I think we'll see HR Product Manager roles popping up soon. At my current company I’m already experimenting with this mindset.
+Take onboarding. We’ve just rolled out a new process. What I want to do next is proper CustDev: ask new hires what was missing, what felt smooth, what they had at previous companies that we don’t. That’s pure gold for improving experience and for recruiting too. Knowing what people actually value is underrated.
+
+Sure, Candidate Journey and Employee Experience aren’t new to HR. But let’s be honest: most of the time it’s a pretty Miro board last opened six months ago… or a workshop deck that changed absolutely nothing.
+HR often lacks systematic thinking (imho).
+
+But we’re building products every day, we just don’t always realize it.
+
+ru: Оживляю свой тг-канал, буду продолжить делиться инсайтами:
+https://t.me/aiaihrcapitan
+
+
+4
+
+Публикация
+
+
+I started studying Product Management last week and the first thing that hit me was that PM isn’t really a job… it’s a way of thinking.
+
+As a recruiter, hiring managers always told me they wanted people with “product thinking,” but only now, it finally clicked: it’s a completely different mindset.
+
+3 insights so far:
+
+1. PM is less “I know the answer” and more “I know how to think to find the right answer” And honestly, that feels incredibly freeing.
+Everything I learned in other fields (expertise, experience, domain knowledge) still matters, but it stops being the main thing.
+The real skill is how you look at the problem.
+For me it’s this: Don’t get attached to answers. Get attached to questions.
+
+2. I used to think my HR and analytics background gave me pretty solid intuition.
+Now I’m constantly checking reality, asking myself: Is this actually true? Is this real behavior or just what I expect to see? etc
+And that’s when you realize how many assumptions you make on autopilot and never validate.
+So yeah, the takeaway: product thinking = nonstop reality checks.
+
+3. Honestly, I thought product courses were mostly about tools.
+But tools are more like a bonus (pst..sometimes they don’t even work..mhm). The real skill is being able to turn chaos into structure, making any problem make sense. Of course, it’s not about memorizing frameworks.
+
+The funny part is that I realized Product Management isn’t actually “new” for me.
+It’s a language that finally ties together everything I’ve done: HR, recruiting, analytics, processes, automation, AI.
+
+Product people, does this make sense? 😊 
+
+ru: Оживляю свой тг-канал, буду продолжить делиться инсайтами:
+https://t.me/aiaihrcapitan
+
+10
+
+Опыт работы
+
+EMCD
+
+1 г. 6 мес.
+
+Удаленная работа
+
+HR/Recruitment Process & Analytics Lead
+
+Полный рабочий день
+
+апр. 2025 г. – настоящее время · 1 г.
+
+Led HR infrastructure, recruiting operations, and people analytics for a distributed tech organization.
+•Built HR and Talent Acquisition infrastructure supporting a distributed team of 400+ employees across 50 countries.
+•Partnered with C-level leadership and 40+ hiring managers to design org structure, define role architecture, and plan workforce growth.
+•Built HR analytics, tracking headcount growth, hiring funnel performance, and recruiting efficiency metrics.
+•Introduced AI-enabled automation and workflow tools (text generation, no-code automation, recruiting workflow optimization) across HR operations.
+•Reduced onboarding time by 40%/ time-to-hire by 35%.
+•Introduced AI automation into recruiting and HR workflows.
+… развернуть
+
+ «HR Project Management», «Project Management» и еще 5 навыков
+
+Talent Acquisition Team Lead
+
+окт. 2024 г. – дек. 2025 г. · 1 г. 3 мес.
+
+Singapore
+
+Owned technical hiring strategy and recruiting operations for global engineering and product teams.
+•Closed 40+ technical hires including Senior, Staff, and C-level roles.
+•Hiring Domains: Backend Engineering (Golang), Security Engineering, AI / ML Engineers, Quantitative finance managers, Product/Project Management, Sales/BD.
+•Partnered with C-level leadership and hiring managers on hiring strategy, workforce planning, and role definition.
+•Implemented recruiting analytics tracking pipeline health, interview conversion, and hiring velocity.
+•Time-to-hire: reduced by 35%. Hiring volume: 60 hires per year.
+•Pipeline size: 35-80 candidates per role. Offer acceptance rate: 98%.
+… развернуть
+
+ «Global Talent Acquisition», «Analytics» и еще 6 навыков
+
+Career Consultant | Coach
+
+Предприниматель · Предприниматель
+
+нояб. 2023 г. – март 2025 г. · 1 г. 5 мес.
+
+Удаленная работа
+
+Provided career advisory and coaching to professionals navigating career growth and job transitions.
+•Delivered 70+ individual career consultations focused on job search strategy, career positioning, and professional growth.
+•Advised clients on CV positioning, interview strategy, and career direction.
+•Supported professionals navigating career transitions, promotions, and role changes.
+•Applied recruiting expertise to improve client success in hiring processes.
+•Certification: ICF Career Coaching Fundamentals Certification.
+… развернуть
+
+CCE
+
+Career Coaching Fundamentals Certification
+
+Senior IT Recruiter
+
+Klika Tech, Inc · Полный рабочий день
+
+сент. 2021 г. – авг. 2024 г. · 3 г.
+
+Poland · Удаленная работа
+
+Led technical hiring across distributed engineering teams building IoT and cloud products.
+•Owned full-cycle recruiting for Senior+ engineers across backend and platform teams.
+•Managed 6-10 concurrent engineering roles monthly across multiple technical domains: Backend Engineering (Java, Go, C++, C, JS,), AI / ML Engineers,Platform Engineering, Project Management, Mobile, QA, Solution Architects.
+•Supported hiring across Europe, LATAM, CIS, and US distributed teams.
+•Time-to-hire: reduced by 29%. 
+Hiring volume: 30 hires per year. 
+Pipeline size: 130-180 candidates per role. 
+Offer acceptance rate: 90%.
+… развернуть
+
+ «Boolean Searching», «Requirements Analysis» и еще 7 навыков
+
+IT Recruiter/HRBP
+
+Telegraph42 Management GmbH · Полный рабочий день
+
+февр. 2019 г. – авг. 2021 г. · 2 г. 7 мес.
+
+Almaty, Kazakhstan · Работа в офисе
+
+Supported company scaling by building recruiting processes and HR operations for a growing team.
+•Built a new team from scratch for a new product, hiring Senior specialists across engineering and business functions. Hiring Domains:
+Backend/frontend Engineering (Java, JS), Product Management, Digital Marketing roles.
+•Managed employee lifecycle processes including onboarding, adaptation, stay interviews, and exit interviews.
+•Built and scaled a new product team from 3 to 100+ employees.
+•Hiring volume: 39 hires per year. Pipeline size: 25 candidates per role. Offer acceptance rate: 95%
+… развернуть
+
+ «IT Recruitment», «Sourcing» и еще 1 навык
+
+Образование
+
+Kазахский университет международных отношений и мировых языков имени Абылай хана
+
+Bachelor's degree
+
+OTUS Онлайн-образование
+
+IT Recruiter
+
+download.pdf
+
+Показать все
+Лицензии и сертификаты
+
+People Analytics
+
+University of Pennsylvania
+
+Дата выдачи: сент. 2025 г.
+
+ИД аккредитации: TV91LZ2SHAJ1
+
+Показать аккредитацию
+
+ChatGPT and AI for Sourcing and Recruitment
+
+Brain Gain Recruiting
+
+Дата выдачи: март 2024 г.
+
+ИД аккредитации: 65c23dacab9ec44ee90b72e0
+
+Показать аккредитацию
+Навыки
+
+HRBP
+
+HR/Recruitment Process & Analytics Lead в компании emcd.io
+
+Подтвердить
+
+HR Project Management
+
+HR/Recruitment Process & Analytics Lead в компании emcd.io
+
+Подтверждено 2 людьми за последние 6 месяцев
+
+2 подтверждения навыков
+
+Подтвердить
+Показать все
+Рекомендации
+Порекомендовать участника Zhanara
+Полученные (2)
+Предоставленные
+
+Kamila Zdrenka-Szostak 
+
+· 2-й
+
+People Enthusiast | VP of People and Culture
+
+28 июня 2024 г., Kamila занимал(а) более высокую должность, чем Zhanara, но не являлся(ась) непосредственным руководителем участника Zhanara
+
+I have the pleasure of working with Zhanara, and I can confidently say she is an outstanding professional in the recruitment field. Her deep understanding of the recruitment process, combined with her quick learning abilities, makes her a valuable asset to any team. 
+
+What makes her stand out is her ability to adapt to any situation, whether it's a new region or a tough role. She always delivers. Plus, she has this unique talent for staying calm under pressure, which enables her to handle demanding situations with ease and professionalism.
+
+Zhanara is a fantastic recruiter and a great person to work with!
+… развернуть
+
+Karine Bagdasaryan 
+
+· 2-й
+
+Klika Tech | looking for Embedded Firmware/Software Developer
+
+26 июня 2024 г., Karine являлся(ась) непосредственным руководителем участника Zhanara
+
+For the past three years, I've had the privilege of closely collaborating with Zhanara. 
+One of Zhanara's most remarkable strengths is her adeptness in managing difficult and seemingly unsolvable positions. She approaches each recruitment challenge with meticulous attention to detail, consistently delivering effective solutions. 
+Zhanara consistently exhibits a calm and composed demeanor that is invaluable, especially in demanding situations. Her methodical approach to tasks ensures that even the most complex challenges are tackled with precision and efficiency. 
+Zhanara's commitment to ongoing learning is evident, and she frequently brings fresh insights and innovative ideas to our team. Her proactive mindset and dedication to excellence have significantly contributed to our team's achievements. 
+It is a pleasure to work with Zhanara!
+… развернуть
+
+Языки
+
+Chinese
+
+Продвинутое владение
+
+English
+
+Владение в совершенстве
+
+Показать все
+Интересы
+Компании
+Группы
+Рассылки
+Уч. заведения
+
+Performa
+
+66 отслеживающих
+
+Отслеживать
+
+HR Breakfast Club
+
+1 209 отслеживающих
+
+Отслеживать
+Показать все
+Больше профилей для вас
+
+Alesya Ptashinskaya 
+
+· 2-й
+
+Talent Acquisition Manager @ emcd
+
+Установить контакт
+
+Maria Barkhatova 
+
+· 2-й
+
+Experienced HR Professional | Talent Acquisition | Project Development | HR Branding | Diversity & Inclusion
+
+Отслеживать
+
+Alexey Bondarenko 
+
+· 2-й
+
+Senior Talent Acquisition manager
+
+Установить контакт
+
+Asya D. 
+
+· 2-й
+
+Business Development Manager at EMCD
+
+Установить контакт
+
+Natalia Morozova 
+
+· 2-й
+
+20K+ HR BP | IT Recruitment mentor | Recruitment Consultant
+
+Отслеживать
+Показать все
+Люди, которых вы можете знать
+
+Из отрасли участника Zhanara
+
+Evgeniia Gaidamak
+
+· 2-й
+
+Product Manager at Yandex.Lavka
+
+Установить контакт
+
+Irina Ovchinnikova
+
+· 3-й
+
+UX/UI designer | Web | AI
+
+Установить контакт
+
+Кирилл Белоножко 
+
+· 2-й
+
+Руководитель проектного офиса @ Yango | AdTech MEA
+
+Установить контакт
+
+Артём Степанов
+
+· 3-й
+
+Yandex Maps ml developer
+
+Установить контакт
+
+Ekaterina Deeva
+
+· 2-й
+
+Yandex NDD Product manager
+
+Установить контакт
+Показать все
+Вам может понравиться
+
+Страницы для вас
+
+Ozon Tech
+
+Технологии, информационные средства и Интернет
+
+46 215 отслеживающих
+
+Valeria и еще 1 контакт работают здесь
+
+Отслеживать
+
+Авито
+
+Технологии, информационные средства и Интернет
+
+65 423 отслеживающих
+
+Elizaveta и еще 15 контактов работают здесь
+
+Отслеживать
+Показать все
+
+О компании
+
+Специальные возможности
+
+Решения для найма
+
+Правила сообщества
+
+Карьера
+
+Решения для маркетинга 
+
+Условия
+
+Рекламные предпочтения
+
+Размещение рекламы
+
+Решения для продаж
+
+Мобильная версия
+
+Для малого бизнеса
+
+Центр безопасности
+
+© LinkedIn Corporation, 2026 г.
+
+Возникли вопросы?
+
+Посетите справочный центр.
+
+Управление настройками уч. записи и конфиденциальности
+
+Перейдите на страницу настроек.
+
+Прозрачность рекомендаций
+
+Узнайте подробнее о рекомендуемом контенте.
+
+Выбрать язык
+
+العربية (арабский)
+বাংলা (бенгали)
+Čeština (чешский)
+Dansk (датский)
+Deutsch (немецкий)
+Ελληνικά (греческий)
+English (английский)
+Español (испанский)
+فارسی (персидский)
+Suomi (финский)
+Français (французский)
+हिंदी (хинди)
+Magyar (венгерский)
+Bahasa Indonesia (индонезийский)
+Italiano (итальянский)
+עברית (иврит)
+日本語 (японский)
+한국어 (корейский)
+मराठी (маратхи)
+Bahasa Malaysia (малайский)
+Nederlands (нидерландский)
+Norsk (норвежский)
+ਪੰਜਾਬੀ (панджаби)
+Polski (польский)
+Português (португальский)
+Română (румынский)
+Русский (Russian)
+Svenska (шведский)
+తెలుగు (телугу)
+ภาษาไทย (тайский)
+Tagalog (тагальский)
+Türkçe (турецкий)
+Українська (украинский)
+Tiếng Việt (вьетнамский)
+简体中文 (китайский (упрощенный))
+正體中文 (китайский (традиционный))

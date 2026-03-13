@@ -1,0 +1,7 @@
+2026/03/11-22:41:03.306 49d4 File C:\Project\pacper\browser-profile\Default\shared_proto_db is locked for recovering successfully
+2026/03/11-22:41:03.306 49d4 Reusing MANIFEST C:\Project\pacper\browser-profile\Default\shared_proto_db/MANIFEST-000001
+2026/03/11-22:41:03.307 49d4 Recovering log #3
+2026/03/11-22:41:03.307 49d4 Reusing old log C:\Project\pacper\browser-profile\Default\shared_proto_db/000003.log 
+2026/03/11-23:00:00.926 49d4 Deletion DBImpl for C:\Project\pacper\browser-profile\Default\shared_proto_db, waiting for background work finished
+2026/03/11-23:00:00.926 49d4 Deletion DBImpl for C:\Project\pacper\browser-profile\Default\shared_proto_db, background work finished
+2026/03/11-23:00:00.926 49d4 File C:\Project\pacper\browser-profile\Default\shared_proto_db unlocked successfully

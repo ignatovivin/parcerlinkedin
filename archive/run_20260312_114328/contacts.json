@@ -1,0 +1,211 @@
+[
+  {
+    "name": "Evgeniya Kostina",
+    "title": "COO",
+    "company": "Unknown",
+    "location": "Россия",
+    "linkedin_url": "https://www.linkedin.com/in/evgeniya-kostina-06b92671",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; geo_match:russia; linkedin_profile"
+  },
+  {
+    "name": "Nikolay Pryanishnikov",
+    "title": "CEO",
+    "company": "Unknown",
+    "location": "Россия",
+    "linkedin_url": "https://www.linkedin.com/in/nikolaypryanishnikov",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; geo_match:russia; linkedin_profile"
+  },
+  {
+    "name": "Richard Phillipps",
+    "title": "CEO",
+    "company": "Unknown",
+    "location": "Русский (Russian)",
+    "linkedin_url": "https://www.linkedin.com/in/richard-phillipps-96294950",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; geo_match:russia; linkedin_profile"
+  },
+  {
+    "name": "Alexandr Martynov",
+    "title": "Director",
+    "company": "Unknown",
+    "location": "Москва, Москва, Россия",
+    "linkedin_url": "https://www.linkedin.com/in/alexandr-martynov-1a086077",
+    "email": "martynovaa@wclass.ru",
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; geo_match:russia; linkedin_profile"
+  },
+  {
+    "name": "Артём Альмуков",
+    "title": "менеджер",
+    "company": "\"Fitness Media\" - Единая Рекламная Сеть",
+    "location": "Россия",
+    "linkedin_url": "https://www.linkedin.com/in/%D0%B0%D1%80%D1%82%D1%91%D0%BC-%D0%B0%D0%BB%D1%8C%D0%BC%D1%83%D0%BA%D0%BE%D0%B2-35ba0065",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Alexey Katyshev",
+    "title": "CEO",
+    "company": "MyFitlab",
+    "location": "Москва, Москва, Россия",
+    "linkedin_url": "https://www.linkedin.com/in/alexey-katyshev-myfitlab",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "ILIA Romanov",
+    "title": "General manager",
+    "company": "Unknown",
+    "location": "Россия",
+    "linkedin_url": "https://www.linkedin.com/in/ilia-romanov-14809a122",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Iliyas Issatayev",
+    "title": "Founder",
+    "company": "Unknown",
+    "location": "Almaty",
+    "linkedin_url": "https://www.linkedin.com/in/iliyas-issatayev-49ba2b10",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Дмитрий Приказчиков",
+    "title": "директор",
+    "company": "Unknown",
+    "location": "Псковская область, Россия",
+    "linkedin_url": "https://www.linkedin.com/in/%D0%B4%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9-%D0%BF%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%BE%D0%B2-8a2127182",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Мария Лапоногова",
+    "title": "менеджер",
+    "company": "Unknown",
+    "location": "Московская область, Россия",
+    "linkedin_url": "https://www.linkedin.com/in/%D0%BC%D0%B0%D1%80%D0%B8%D1%8F-%D0%BB%D0%B0%D0%BF%D0%BE%D0%BD%D0%BE%D0%B3%D0%BE%D0%B2%D0%B0-01377985",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Elena Miroshnichenko",
+    "title": "Manager",
+    "company": "Unknown",
+    "location": "Россия",
+    "linkedin_url": "https://www.linkedin.com/in/elena-miroshnichenko-064430a8",
+    "email": "lenamirosh-77@mail.ru",
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Ekaterina Panova",
+    "title": "руководитель",
+    "company": "Unknown",
+    "location": "Москва, Москва, Россия",
+    "linkedin_url": "https://www.linkedin.com/in/panovakatrin",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Alexey Sokovykh",
+    "title": "manager",
+    "company": "Unknown",
+    "location": "Москва, Москва, Россия",
+    "linkedin_url": "https://www.linkedin.com/in/alexey-sokovykh-a6a6b524",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Дарья Василец",
+    "title": "Manager",
+    "company": "Unknown",
+    "location": "Россия",
+    "linkedin_url": "https://www.linkedin.com/in/%D0%B4%D0%B0%D1%80%D1%8C%D1%8F-%D0%B2%D0%B0%D1%81%D0%B8%D0%BB%D0%B5%D1%86-675145b2",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Andrew Minaev",
+    "title": "Manager",
+    "company": "Unknown",
+    "location": "Москва, Москва, Россия",
+    "linkedin_url": "https://www.linkedin.com/in/andrew-minaev",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Dmitriy Ivanov",
+    "title": "manager",
+    "company": "Unknown",
+    "location": "Санкт-Петербург, Санкт-Петербург, Россия",
+    "linkedin_url": "https://www.linkedin.com/in/dmitriy-ivanov-34287360",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Alex Katyshev",
+    "title": "manager",
+    "company": "Unknown",
+    "location": "Москва, Москва, Россия",
+    "linkedin_url": "https://www.linkedin.com/in/alex-katyshev-b8766356",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Bukovshin Denis",
+    "title": "Manager",
+    "company": "Unknown",
+    "location": "Москва, Москва, Россия",
+    "linkedin_url": "https://www.linkedin.com/in/bukovshin-denis-9ba86177",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  },
+  {
+    "name": "Vitaliy Semenov",
+    "title": "Manager",
+    "company": "Unknown",
+    "location": "Россия",
+    "linkedin_url": "https://www.linkedin.com/in/vitaliyasemenov",
+    "email": null,
+    "phone": null,
+    "degree": "Unknown",
+    "segment_match": "role_match; segment_keywords:fitness; linkedin_profile"
+  }
+]

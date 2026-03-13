@@ -1,0 +1,4 @@
+2026/03/12-07:37:03.207 312c File C:\Project\pacper\browser-profile\Default\Sync Data\LevelDB is locked for recovering successfully
+2026/03/12-07:37:03.211 312c Reusing MANIFEST C:\Project\pacper\browser-profile\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/03/12-07:37:03.211 312c Recovering log #81
+2026/03/12-07:37:03.212 312c Reusing old log C:\Project\pacper\browser-profile\Default\Sync Data\LevelDB/000081.log 

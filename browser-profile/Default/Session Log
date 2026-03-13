@@ -1,0 +1,647 @@
+026-03-11 12:10:16.178 [0] OpenAndWriteHeader
+2026-03-11 12:10:16.178 [0] OpenAndWriteHeader done
+2026-03-11 12:10:16.178 [0] TruncateOrOpenFile done
+2026-03-11 12:10:18.749 [1] AppendCommands
+2026-03-11 12:10:21.385 [1] AppendCommands
+2026-03-11 12:10:23.593 [0] ScheduleResetCommands
+2026-03-11 12:10:23.593 [2] ClearPendingCommands
+2026-03-11 12:10:23.593 [5] BuildCommandsForBrowser
+2026-03-11 12:10:24.164 [84] AppendCommandsWithReset
+2026-03-11 12:10:24.164 [0] TruncateOrOpenFile
+2026-03-11 12:10:24.164 [0] OpenAndWriteHeader
+2026-03-11 12:10:24.164 [0] OpenAndWriteHeader done
+2026-03-11 12:10:24.164 [0] TruncateOrOpenFile done
+2026-03-11 12:10:26.810 [1] AppendCommands
+2026-03-11 12:10:29.321 [1] AppendCommands
+2026-03-11 12:10:32.163 [1] AppendCommands
+2026-03-11 12:10:37.098 [0] ScheduleResetCommands
+2026-03-11 12:10:37.098 [9] ClearPendingCommands
+2026-03-11 12:10:37.098 [5] BuildCommandsForBrowser
+2026-03-11 12:10:37.760 [80] AppendCommandsWithReset
+2026-03-11 12:10:37.760 [0] TruncateOrOpenFile
+2026-03-11 12:10:37.760 [0] OpenAndWriteHeader
+2026-03-11 12:10:37.760 [0] OpenAndWriteHeader done
+2026-03-11 12:10:37.760 [0] TruncateOrOpenFile done
+2026-03-11 12:10:40.842 [1] AppendCommands
+2026-03-11 12:10:43.544 [1] AppendCommands
+2026-03-11 12:10:47.088 [1] AppendCommands
+2026-03-11 12:10:50.967 [8] AppendCommands
+2026-03-11 12:10:53.554 [1] AppendCommands
+2026-03-11 12:10:56.163 [1] AppendCommands
+2026-03-11 12:10:58.560 [0] ScheduleResetCommands
+2026-03-11 12:10:58.560 [2] ClearPendingCommands
+2026-03-11 12:10:58.560 [5] BuildCommandsForBrowser
+2026-03-11 12:11:00.678 [87] AppendCommandsWithReset
+2026-03-11 12:11:00.678 [0] TruncateOrOpenFile
+2026-03-11 12:11:00.678 [0] OpenAndWriteHeader
+2026-03-11 12:11:00.678 [0] OpenAndWriteHeader done
+2026-03-11 12:11:00.678 [0] TruncateOrOpenFile done
+2026-03-11 12:11:03.213 [1] AppendCommands
+2026-03-11 12:11:04.001 [1] AppendCommands
+2026-03-11 12:11:04.004 [0] Flush done
+2026-03-11 12:11:07.135 [1] AppendCommands
+2026-03-11 12:11:09.634 [0] ScheduleResetCommands
+2026-03-11 12:11:09.634 [2] ClearPendingCommands
+2026-03-11 12:11:09.634 [5] BuildCommandsForBrowser
+2026-03-11 12:11:12.108 [84] AppendCommandsWithReset
+2026-03-11 12:11:12.108 [0] TruncateOrOpenFile
+2026-03-11 12:11:12.108 [0] OpenAndWriteHeader
+2026-03-11 12:11:12.109 [0] OpenAndWriteHeader done
+2026-03-11 12:11:12.109 [0] TruncateOrOpenFile done
+2026-03-11 12:11:14.786 [1] AppendCommands
+2026-03-11 12:11:17.742 [1] AppendCommands
+2026-03-11 12:11:20.600 [1] AppendCommands
+2026-03-11 12:11:23.047 [0] ScheduleResetCommands
+2026-03-11 12:11:23.047 [9] ClearPendingCommands
+2026-03-11 12:11:23.047 [5] BuildCommandsForBrowser
+2026-03-11 12:11:23.841 [80] AppendCommandsWithReset
+2026-03-11 12:11:23.841 [0] TruncateOrOpenFile
+2026-03-11 12:11:23.841 [0] OpenAndWriteHeader
+2026-03-11 12:11:23.841 [0] OpenAndWriteHeader done
+2026-03-11 12:11:23.841 [0] TruncateOrOpenFile done
+2026-03-11 12:11:26.673 [1] AppendCommands
+2026-03-11 12:11:29.444 [1] AppendCommands
+2026-03-11 12:11:33.487 [1] AppendCommands
+2026-03-11 12:11:36.514 [12] AppendCommands
+2026-03-11 12:11:39.182 [1] AppendCommands
+2026-03-11 12:11:44.443 [7] AppendCommands
+2026-03-11 12:11:47.010 [7] AppendCommands
+2026-03-11 12:11:49.735 [1] AppendCommands
+2026-03-11 12:11:50.993 [0] ScheduleResetCommands
+2026-03-11 12:11:50.993 [2] ClearPendingCommands
+2026-03-11 12:11:50.993 [5] BuildCommandsForBrowser
+2026-03-11 12:11:52.369 [87] AppendCommandsWithReset
+2026-03-11 12:11:52.370 [0] TruncateOrOpenFile
+2026-03-11 12:11:52.370 [0] OpenAndWriteHeader
+2026-03-11 12:11:52.370 [0] OpenAndWriteHeader done
+2026-03-11 12:11:52.370 [0] TruncateOrOpenFile done
+2026-03-11 12:11:55.579 [1] AppendCommands
+2026-03-11 12:12:03.670 [1] AppendCommands
+2026-03-11 12:12:04.639 [1] AppendCommands
+2026-03-11 12:12:04.641 [0] Flush done
+2026-03-11 12:12:11.304 [1] AppendCommands
+2026-03-11 12:12:15.168 [1] AppendCommands
+2026-03-11 12:12:38.026 [0] ScheduleResetCommands
+2026-03-11 12:12:38.026 [2] ClearPendingCommands
+2026-03-11 12:12:38.026 [5] BuildCommandsForBrowser
+2026-03-11 12:12:40.475 [84] AppendCommandsWithReset
+2026-03-11 12:12:40.475 [0] TruncateOrOpenFile
+2026-03-11 12:12:40.475 [0] OpenAndWriteHeader
+2026-03-11 12:12:40.475 [0] OpenAndWriteHeader done
+2026-03-11 12:12:40.475 [0] TruncateOrOpenFile done
+2026-03-11 12:12:49.411 [1] AppendCommands
+2026-03-11 12:12:51.960 [1] AppendCommands
+2026-03-11 12:12:57.323 [1] AppendCommands
+2026-03-11 12:13:00.632 [1] AppendCommands
+2026-03-11 12:13:08.803 [1] AppendCommands
+2026-03-11 12:13:08.805 [0] Flush done
+2026-03-11 12:14:01.293 [8] AppendCommands
+2026-03-11 12:14:03.812 [1] AppendCommands
+2026-03-11 12:14:06.793 [1] AppendCommands
+2026-03-11 12:14:09.097 [0] ScheduleResetCommands
+2026-03-11 12:14:09.097 [2] ClearPendingCommands
+2026-03-11 12:14:09.097 [5] BuildCommandsForBrowser
+2026-03-11 12:14:11.584 [87] AppendCommandsWithReset
+2026-03-11 12:14:11.584 [0] TruncateOrOpenFile
+2026-03-11 12:14:11.584 [0] OpenAndWriteHeader
+2026-03-11 12:14:11.584 [0] OpenAndWriteHeader done
+2026-03-11 12:14:11.584 [0] TruncateOrOpenFile done
+2026-03-11 12:14:14.162 [1] AppendCommands
+2026-03-11 12:14:16.750 [1] AppendCommands
+2026-03-11 12:14:18.385 [0] ScheduleResetCommands
+2026-03-11 12:14:18.385 [2] ClearPendingCommands
+2026-03-11 12:14:18.385 [5] BuildCommandsForBrowser
+2026-03-11 12:14:19.722 [84] AppendCommandsWithReset
+2026-03-11 12:14:19.722 [0] TruncateOrOpenFile
+2026-03-11 12:14:19.722 [0] OpenAndWriteHeader
+2026-03-11 12:14:19.722 [0] OpenAndWriteHeader done
+2026-03-11 12:14:19.722 [0] TruncateOrOpenFile done
+2026-03-11 12:14:22.423 [1] AppendCommands
+2026-03-11 12:14:25.093 [1] AppendCommands
+2026-03-11 12:14:32.521 [1] AppendCommands
+2026-03-11 12:14:58.795 [0] Flush done
+2026-03-11 12:15:15.823 [8] AppendCommands
+2026-03-11 12:15:18.382 [1] AppendCommands
+2026-03-11 12:15:25.529 [0] ScheduleResetCommands
+2026-03-11 12:15:25.529 [2] ClearPendingCommands
+2026-03-11 12:15:25.529 [5] BuildCommandsForBrowser
+2026-03-11 12:15:27.631 [87] AppendCommandsWithReset
+2026-03-11 12:15:27.631 [0] TruncateOrOpenFile
+2026-03-11 12:15:27.631 [0] OpenAndWriteHeader
+2026-03-11 12:15:27.631 [0] OpenAndWriteHeader done
+2026-03-11 12:15:27.631 [0] TruncateOrOpenFile done
+2026-03-11 12:15:30.174 [1] AppendCommands
+2026-03-11 12:15:32.707 [1] AppendCommands
+2026-03-11 12:15:35.946 [0] ScheduleResetCommands
+2026-03-11 12:15:35.946 [2] ClearPendingCommands
+2026-03-11 12:15:35.946 [5] BuildCommandsForBrowser
+2026-03-11 12:15:37.496 [84] AppendCommandsWithReset
+2026-03-11 12:15:37.496 [0] TruncateOrOpenFile
+2026-03-11 12:15:37.496 [0] OpenAndWriteHeader
+2026-03-11 12:15:37.496 [0] OpenAndWriteHeader done
+2026-03-11 12:15:37.496 [0] TruncateOrOpenFile done
+2026-03-11 12:15:40.172 [1] AppendCommands
+2026-03-11 12:15:42.838 [1] AppendCommands
+2026-03-11 12:15:50.016 [1] AppendCommands
+2026-03-11 12:16:11.191 [0] ScheduleResetCommands
+2026-03-11 12:16:11.191 [9] ClearPendingCommands
+2026-03-11 12:16:11.191 [5] BuildCommandsForBrowser
+2026-03-11 12:16:12.226 [80] AppendCommandsWithReset
+2026-03-11 12:16:12.227 [0] TruncateOrOpenFile
+2026-03-11 12:16:12.227 [0] OpenAndWriteHeader
+2026-03-11 12:16:12.227 [0] OpenAndWriteHeader done
+2026-03-11 12:16:12.227 [0] TruncateOrOpenFile done
+2026-03-11 12:16:13.323 [1] AppendCommands
+2026-03-11 12:16:13.325 [0] Flush done
+2026-03-11 12:16:15.887 [1] AppendCommands
+2026-03-11 12:16:18.883 [1] AppendCommands
+2026-03-11 12:16:21.384 [8] AppendCommands
+2026-03-11 12:16:24.068 [1] AppendCommands
+2026-03-11 12:16:26.806 [0] ScheduleResetCommands
+2026-03-11 12:16:26.807 [2] ClearPendingCommands
+2026-03-11 12:16:26.807 [5] BuildCommandsForBrowser
+2026-03-11 12:16:26.820 [81] AppendCommandsWithReset
+2026-03-11 12:16:26.820 [0] TruncateOrOpenFile
+2026-03-11 12:16:26.820 [0] OpenAndWriteHeader
+2026-03-11 12:16:26.820 [0] OpenAndWriteHeader done
+2026-03-11 12:16:26.820 [0] TruncateOrOpenFile done
+2026-03-11 12:16:29.321 [7] AppendCommands
+2026-03-11 12:16:32.023 [1] AppendCommands
+2026-03-11 12:16:34.639 [1] AppendCommands
+2026-03-11 12:16:37.444 [0] ScheduleResetCommands
+2026-03-11 12:16:37.444 [2] ClearPendingCommands
+2026-03-11 12:16:37.444 [5] BuildCommandsForBrowser
+2026-03-11 12:16:39.654 [84] AppendCommandsWithReset
+2026-03-11 12:16:39.655 [0] TruncateOrOpenFile
+2026-03-11 12:16:39.655 [0] OpenAndWriteHeader
+2026-03-11 12:16:39.655 [0] OpenAndWriteHeader done
+2026-03-11 12:16:39.655 [0] TruncateOrOpenFile done
+2026-03-11 12:16:42.175 [1] AppendCommands
+2026-03-11 12:16:44.816 [1] AppendCommands
+2026-03-11 12:16:48.631 [0] ScheduleResetCommands
+2026-03-11 12:16:48.631 [9] ClearPendingCommands
+2026-03-11 12:16:48.632 [5] BuildCommandsForBrowser
+2026-03-11 12:16:49.590 [80] AppendCommandsWithReset
+2026-03-11 12:16:49.590 [0] TruncateOrOpenFile
+2026-03-11 12:16:49.590 [0] OpenAndWriteHeader
+2026-03-11 12:16:49.590 [0] OpenAndWriteHeader done
+2026-03-11 12:16:49.590 [0] TruncateOrOpenFile done
+2026-03-11 12:16:52.741 [1] AppendCommands
+2026-03-11 12:16:55.465 [1] AppendCommands
+2026-03-11 12:16:59.645 [8] AppendCommands
+2026-03-11 12:17:02.298 [1] AppendCommands
+2026-03-11 12:17:04.801 [1] AppendCommands
+2026-03-11 12:17:08.751 [1] AppendCommands
+2026-03-11 12:17:10.756 [0] ScheduleResetCommands
+2026-03-11 12:17:10.756 [2] ClearPendingCommands
+2026-03-11 12:17:10.756 [5] BuildCommandsForBrowser
+2026-03-11 12:17:12.145 [87] AppendCommandsWithReset
+2026-03-11 12:17:12.145 [0] TruncateOrOpenFile
+2026-03-11 12:17:12.145 [0] OpenAndWriteHeader
+2026-03-11 12:17:12.145 [0] OpenAndWriteHeader done
+2026-03-11 12:17:12.145 [0] TruncateOrOpenFile done
+2026-03-11 12:17:13.388 [1] AppendCommands
+2026-03-11 12:17:13.390 [0] Flush done
+2026-03-11 12:17:16.337 [1] AppendCommands
+2026-03-11 12:17:18.938 [1] AppendCommands
+2026-03-11 12:17:28.734 [0] ScheduleResetCommands
+2026-03-11 12:17:28.734 [9] ClearPendingCommands
+2026-03-11 12:17:28.734 [5] BuildCommandsForBrowser
+2026-03-11 12:17:28.802 [80] AppendCommandsWithReset
+2026-03-11 12:17:28.802 [0] TruncateOrOpenFile
+2026-03-11 12:17:28.802 [0] OpenAndWriteHeader
+2026-03-11 12:17:28.802 [0] OpenAndWriteHeader done
+2026-03-11 12:17:28.802 [0] TruncateOrOpenFile done
+2026-03-11 12:17:28.805 [0] CommandStorageBackend done
+2026-03-11 17:41:03.282 [0] Session Log Truncated
+2026-03-11 17:41:03.282 [0] InitSessionLog done
+2026-03-11 17:41:03.282 [1] New session 25.12.5.693 (spaces: 1)
+2026-03-11 17:41:03.282 [0] ScheduleResetCommands
+2026-03-11 17:41:03.282 [0] ClearPendingCommands
+2026-03-11 17:41:03.283 [0] RegisterProfile background mode
+2026-03-11 17:41:03.291 [1] AddKeepAlive: keep_alives=2
+2026-03-11 17:41:03.291 [0] Request last session windows
+2026-03-11 17:41:03.291 [0] ReadLastSessionCommands
+2026-03-11 17:41:03.291 [3]   SessionState (4)
+2026-03-11 17:41:03.291 [0]     13417705048802669: 112
+2026-03-11 17:41:03.292 [0]     13417705032145355: 185
+2026-03-11 17:41:03.292 [0]     13417687843808205: 228
+2026-03-11 17:41:03.292 [0]     13417681442105727: 136
+2026-03-11 17:41:03.292 [1]   Init
+2026-03-11 17:41:03.296 [0]   Init done
+2026-03-11 17:41:03.296 [0]   ReadCommandsFromFile
+2026-03-11 17:41:03.296 [0]   ReadCommandsFromFile done: 112 (80)
+2026-03-11 17:41:03.296 [0] ReadLastSessionCommands done
+2026-03-11 17:41:03.296 [1] GetLastSession synchronously
+2026-03-11 17:41:03.309 [0] OnGotSession: windows=1, tabs=5, pinned=0, ignored=0, ignored_pinned=0, spaces=1
+2026-03-11 17:41:03.309 [0] IsReadyToProcessSessionWindows
+2026-03-11 17:41:03.311 [0] IsReadyToProcessSessionWindows
+2026-03-11 17:41:03.312 [0] OnGotSession(apps): windows=0, tabs=0, pinned=0, ignored=0, ignored_pinned=0, spaces=0
+2026-03-11 17:41:03.312 [1] IsReadyToProcessSessionWindows
+2026-03-11 17:41:03.312 [0] GetLastSession synchronously done
+2026-03-11 17:41:03.312 [1] AddKeepAlive: keep_alives=2
+2026-03-11 17:41:03.340 [0] WindowOpened
+2026-03-11 17:41:03.340 [1] OnSpaceAdded: 1381450762
+2026-03-11 17:41:03.340 [1] OnActiveSpaceChanged
+2026-03-11 17:41:03.341 [1] RestoreSpaces
+2026-03-11 17:41:03.343 [1] OnTabInsertedAt: tabs=1, pinned=0, space=1381450762
+2026-03-11 17:41:03.350 [1] OnTabInsertedAt: tabs=2, pinned=0, space=1381450762
+2026-03-11 17:41:03.352 [1] OnTabInsertedAt: tabs=3, pinned=0, space=1381450762
+2026-03-11 17:41:03.353 [1] OnTabInsertedAt: tabs=4, pinned=0, space=1381450762
+2026-03-11 17:41:03.355 [3] ActiveTabChanged
+2026-03-11 17:41:03.374 [1] OnTabInsertedAt: tabs=5, pinned=0, space=1381450762
+2026-03-11 17:41:03.374 [0] Sync shared tabs in spaces
+2026-03-11 17:41:03.376 [1] OnTabInsertedAt: tabs=6, pinned=0, space=1381450762
+2026-03-11 17:41:03.377 [5] ActiveTabChanged
+2026-03-11 17:41:03.382 [0] ! SkipEntry
+2026-03-11 17:41:03.382 [0] Session restored
+2026-03-11 17:41:03.385 [0] OnWindowsAndTabsRestored
+2026-03-11 17:41:03.385 [0] ! LostTabs=9; LostPinnedTabs=0
+2026-03-11 17:41:03.385 [1] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:41:03.386 [1] Launch
+2026-03-11 17:41:07.491 [2] ActiveTabChanged
+2026-03-11 17:41:12.587 [1] OnTabClosing: tabs=5, pinned=0, space=0
+2026-03-11 17:41:12.587 [0] OnTabDetached
+2026-03-11 17:41:12.803 [1] OnTabClosing: tabs=4, pinned=0, space=0
+2026-03-11 17:41:12.804 [0] OnTabDetached
+2026-03-11 17:41:13.264 [1] OnTabClosing: tabs=3, pinned=0, space=0
+2026-03-11 17:41:13.264 [0] OnTabDetached
+2026-03-11 17:41:16.332 [1] OnTabInsertedAt: tabs=4, pinned=0, space=1381450762
+2026-03-11 17:41:16.338 [3] ActiveTabChanged
+2026-03-11 17:41:18.390 [315] AppendCommandsWithReset
+2026-03-11 17:41:18.390 [0] TruncateOrOpenFile
+2026-03-11 17:41:18.390 [0] OpenAndWriteHeader
+2026-03-11 17:41:18.391 [0] OpenAndWriteHeader done
+2026-03-11 17:41:18.391 [0] TruncateOrOpenFile done
+2026-03-11 17:41:18.397 [18] AddKeepAlive: keep_alives=2
+2026-03-11 17:41:18.397 [18] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:41:21.025 [5] AppendCommands
+2026-03-11 17:41:23.628 [3] AppendCommands
+2026-03-11 17:41:23.858 [0] ActiveTabChanged
+2026-03-11 17:41:26.358 [4] AppendCommands
+2026-03-11 17:41:29.122 [9] AppendCommands
+2026-03-11 17:41:31.761 [8] AppendCommands
+2026-03-11 17:41:34.459 [1] AppendCommands
+2026-03-11 17:41:37.826 [11] AppendCommands
+2026-03-11 17:41:40.691 [1] AppendCommands
+2026-03-11 17:41:43.369 [1] AppendCommands
+2026-03-11 17:41:47.043 [6] AppendCommands
+2026-03-11 17:41:49.812 [3] AppendCommands
+2026-03-11 17:41:52.568 [1] AppendCommands
+2026-03-11 17:41:58.522 [1] AppendCommands
+2026-03-11 17:42:01.418 [11] AppendCommands
+2026-03-11 17:42:04.340 [1] AppendCommands
+2026-03-11 17:42:07.708 [1] AppendCommands
+2026-03-11 17:42:13.387 [8] AppendCommands
+2026-03-11 17:42:15.901 [1] AppendCommands
+2026-03-11 17:42:18.495 [1] AppendCommands
+2026-03-11 17:42:18.528 [0] Flush done
+2026-03-11 17:42:22.860 [1] AppendCommands
+2026-03-11 17:42:26.729 [11] AppendCommands
+2026-03-11 17:42:29.722 [1] AppendCommands
+2026-03-11 17:42:36.238 [8] AppendCommands
+2026-03-11 17:42:38.905 [1] AppendCommands
+2026-03-11 17:42:42.217 [1] AppendCommands
+2026-03-11 17:42:44.740 [1] AppendCommands
+2026-03-11 17:42:47.877 [11] AppendCommands
+2026-03-11 17:42:50.622 [1] AppendCommands
+2026-03-11 17:42:53.763 [1] AppendCommands
+2026-03-11 17:42:56.731 [8] AppendCommands
+2026-03-11 17:42:59.327 [1] AppendCommands
+2026-03-11 17:43:01.880 [1] AppendCommands
+2026-03-11 17:43:06.592 [6] AppendCommands
+2026-03-11 17:43:09.153 [6] AppendCommands
+2026-03-11 17:43:12.156 [1] AppendCommands
+2026-03-11 17:43:14.995 [6] AppendCommands
+2026-03-11 17:43:17.709 [3] AppendCommands
+2026-03-11 17:43:20.360 [1] AppendCommands
+2026-03-11 17:43:20.362 [0] Flush done
+2026-03-11 17:43:22.969 [1] AppendCommands
+2026-03-11 17:43:28.921 [11] AppendCommands
+2026-03-11 17:43:31.452 [1] AppendCommands
+2026-03-11 17:43:34.093 [1] AppendCommands
+2026-03-11 17:43:36.631 [1] AppendCommands
+2026-03-11 17:43:41.684 [8] AppendCommands
+2026-03-11 17:43:42.296 [6] AddKeepAlive: keep_alives=2
+2026-03-11 17:43:42.305 [6] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:43:42.330 [6] AddKeepAlive: keep_alives=2
+2026-03-11 17:43:42.330 [6] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:43:42.438 [6] AddKeepAlive: keep_alives=2
+2026-03-11 17:43:42.438 [6] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:43:42.464 [6] AddKeepAlive: keep_alives=2
+2026-03-11 17:43:42.465 [6] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:43:42.475 [6] AddKeepAlive: keep_alives=2
+2026-03-11 17:43:42.475 [6] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:43:42.483 [6] AddKeepAlive: keep_alives=2
+2026-03-11 17:43:42.484 [6] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:43:42.498 [6] AddKeepAlive: keep_alives=2
+2026-03-11 17:43:42.499 [6] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:43:42.510 [6] AddKeepAlive: keep_alives=2
+2026-03-11 17:43:42.510 [6] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:43:42.516 [6] AddKeepAlive: keep_alives=2
+2026-03-11 17:43:42.517 [6] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:43:42.520 [6] AddKeepAlive: keep_alives=2
+2026-03-11 17:43:42.521 [6] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:43:42.537 [6] AddKeepAlive: keep_alives=2
+2026-03-11 17:43:42.537 [6] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:43:42.545 [6] AddKeepAlive: keep_alives=2
+2026-03-11 17:43:42.545 [6] RemoveKeepAlive: keep_alives=1
+2026-03-11 17:43:44.464 [6] AppendCommands
+2026-03-11 17:43:47.303 [1] AppendCommands
+2026-03-11 17:43:51.376 [9] AppendCommands
+2026-03-11 17:43:54.931 [1] AppendCommands
+2026-03-11 17:43:57.696 [1] AppendCommands
+2026-03-11 17:44:20.471 [0] Flush done
+2026-03-11 17:44:48.924 [9] AppendCommands
+2026-03-11 17:44:52.197 [1] AppendCommands
+2026-03-11 17:44:55.266 [1] AppendCommands
+2026-03-11 17:45:45.305 [9] AppendCommands
+2026-03-11 17:45:46.424 [1] AppendCommands
+2026-03-11 17:45:46.426 [0] Flush done
+2026-03-11 17:45:50.621 [1] AppendCommands
+2026-03-11 17:45:55.881 [9] AppendCommands
+2026-03-11 17:46:25.932 [9] AppendCommands
+2026-03-11 17:46:29.216 [1] AppendCommands
+2026-03-11 17:46:37.321 [1] AppendCommands
+2026-03-11 17:46:48.123 [0] Flush done
+2026-03-11 17:46:58.150 [1] AppendCommands
+2026-03-11 17:47:03.209 [9] AppendCommands
+2026-03-11 17:47:09.381 [1] AppendCommands
+2026-03-11 17:47:12.463 [250] Optimize session
+2026-03-11 17:47:12.463 [0] ScheduleResetCommands
+2026-03-11 17:47:12.463 [9] ClearPendingCommands
+2026-03-11 17:47:12.463 [4] BuildCommandsForBrowser
+2026-03-11 17:47:14.389 [64] AppendCommandsWithReset
+2026-03-11 17:47:14.389 [0] TruncateOrOpenFile
+2026-03-11 17:47:14.389 [0] OpenAndWriteHeader
+2026-03-11 17:47:14.389 [0] OpenAndWriteHeader done
+2026-03-11 17:47:14.389 [0] TruncateOrOpenFile done
+2026-03-11 17:47:17.662 [1] AppendCommands
+2026-03-11 17:47:20.332 [1] AppendCommands
+2026-03-11 17:47:55.654 [0] Flush done
+2026-03-11 17:48:08.442 [9] AppendCommands
+2026-03-11 17:48:11.720 [1] AppendCommands
+2026-03-11 17:48:19.870 [1] AppendCommands
+2026-03-11 17:48:22.389 [0] ScheduleResetCommands
+2026-03-11 17:48:22.389 [1] ClearPendingCommands
+2026-03-11 17:48:22.389 [4] BuildCommandsForBrowser
+2026-03-11 17:48:24.883 [66] AppendCommandsWithReset
+2026-03-11 17:48:24.883 [0] TruncateOrOpenFile
+2026-03-11 17:48:24.883 [0] OpenAndWriteHeader
+2026-03-11 17:48:24.883 [0] OpenAndWriteHeader done
+2026-03-11 17:48:24.883 [0] TruncateOrOpenFile done
+2026-03-11 17:48:46.699 [5] AppendCommands
+2026-03-11 17:48:51.339 [9] AppendCommands
+2026-03-11 17:48:55.552 [1] AppendCommands
+2026-03-11 17:49:05.945 [0] Flush done
+2026-03-11 17:49:18.041 [1] AppendCommands
+2026-03-11 17:49:47.750 [0] ScheduleResetCommands
+2026-03-11 17:49:47.750 [1] ClearPendingCommands
+2026-03-11 17:49:47.750 [4] BuildCommandsForBrowser
+2026-03-11 17:49:50.246 [68] AppendCommandsWithReset
+2026-03-11 17:49:50.246 [0] TruncateOrOpenFile
+2026-03-11 17:49:50.246 [0] OpenAndWriteHeader
+2026-03-11 17:49:50.246 [0] OpenAndWriteHeader done
+2026-03-11 17:49:50.246 [0] TruncateOrOpenFile done
+2026-03-11 17:49:53.600 [1] AppendCommands
+2026-03-11 17:49:56.392 [1] AppendCommands
+2026-03-11 17:50:04.126 [9] AppendCommands
+2026-03-11 17:50:10.113 [1] AppendCommands
+2026-03-11 17:50:15.544 [0] Flush done
+2026-03-11 17:50:24.256 [0] ScheduleResetCommands
+2026-03-11 17:50:24.256 [1] ClearPendingCommands
+2026-03-11 17:50:24.256 [4] BuildCommandsForBrowser
+2026-03-11 17:50:26.741 [70] AppendCommandsWithReset
+2026-03-11 17:50:26.741 [0] TruncateOrOpenFile
+2026-03-11 17:50:26.741 [0] OpenAndWriteHeader
+2026-03-11 17:50:26.741 [0] OpenAndWriteHeader done
+2026-03-11 17:50:26.741 [0] TruncateOrOpenFile done
+2026-03-11 17:50:30.036 [1] AppendCommands
+2026-03-11 17:50:35.952 [1] AppendCommands
+2026-03-11 17:50:43.746 [1] AppendCommands
+2026-03-11 17:51:01.716 [9] AppendCommands
+2026-03-11 17:51:12.687 [1] AppendCommands
+2026-03-11 17:51:18.272 [0] ScheduleResetCommands
+2026-03-11 17:51:18.272 [1] ClearPendingCommands
+2026-03-11 17:51:18.272 [4] BuildCommandsForBrowser
+2026-03-11 17:51:20.766 [70] AppendCommandsWithReset
+2026-03-11 17:51:20.766 [0] TruncateOrOpenFile
+2026-03-11 17:51:20.766 [0] OpenAndWriteHeader
+2026-03-11 17:51:20.766 [0] OpenAndWriteHeader done
+2026-03-11 17:51:20.766 [0] TruncateOrOpenFile done
+2026-03-11 17:51:24.052 [1] AppendCommands
+2026-03-11 17:51:24.241 [1] AppendCommands
+2026-03-11 17:51:24.244 [0] Flush done
+2026-03-11 17:51:31.765 [9] AppendCommands
+2026-03-11 17:51:37.779 [1] AppendCommands
+2026-03-11 17:52:22.643 [0] ScheduleResetCommands
+2026-03-11 17:52:22.643 [1] ClearPendingCommands
+2026-03-11 17:52:22.643 [4] BuildCommandsForBrowser
+2026-03-11 17:52:25.128 [70] AppendCommandsWithReset
+2026-03-11 17:52:25.128 [0] TruncateOrOpenFile
+2026-03-11 17:52:25.128 [0] OpenAndWriteHeader
+2026-03-11 17:52:25.128 [0] OpenAndWriteHeader done
+2026-03-11 17:52:25.128 [0] TruncateOrOpenFile done
+2026-03-11 17:52:28.434 [1] AppendCommands
+2026-03-11 17:52:29.267 [0] Flush done
+2026-03-11 17:52:36.869 [1] AppendCommands
+2026-03-11 17:52:52.600 [1] AppendCommands
+2026-03-11 17:52:58.267 [1] AppendCommands
+2026-03-11 17:53:04.240 [9] AppendCommands
+2026-03-11 17:53:14.383 [0] ScheduleResetCommands
+2026-03-11 17:53:14.383 [1] ClearPendingCommands
+2026-03-11 17:53:14.383 [4] BuildCommandsForBrowser
+2026-03-11 17:53:16.883 [68] AppendCommandsWithReset
+2026-03-11 17:53:16.884 [0] TruncateOrOpenFile
+2026-03-11 17:53:16.884 [0] OpenAndWriteHeader
+2026-03-11 17:53:16.884 [0] OpenAndWriteHeader done
+2026-03-11 17:53:16.884 [0] TruncateOrOpenFile done
+2026-03-11 17:53:22.867 [1] AppendCommands
+2026-03-11 17:53:27.998 [1] AppendCommands
+2026-03-11 17:53:33.427 [9] AppendCommands
+2026-03-11 17:53:34.369 [0] Flush done
+2026-03-11 17:53:40.286 [1] AppendCommands
+2026-03-11 17:53:42.708 [0] ScheduleResetCommands
+2026-03-11 17:53:42.708 [1] ClearPendingCommands
+2026-03-11 17:53:42.708 [4] BuildCommandsForBrowser
+2026-03-11 17:53:45.199 [70] AppendCommandsWithReset
+2026-03-11 17:53:45.199 [0] TruncateOrOpenFile
+2026-03-11 17:53:45.199 [0] OpenAndWriteHeader
+2026-03-11 17:53:45.199 [0] OpenAndWriteHeader done
+2026-03-11 17:53:45.199 [0] TruncateOrOpenFile done
+2026-03-11 17:53:48.470 [1] AppendCommands
+2026-03-11 17:53:51.120 [1] AppendCommands
+2026-03-11 17:54:37.788 [0] Flush done
+2026-03-11 17:54:43.229 [9] AppendCommands
+2026-03-11 17:54:46.510 [1] AppendCommands
+2026-03-11 17:54:49.436 [1] AppendCommands
+2026-03-11 17:55:40.730 [0] Flush done
+2026-03-11 17:55:57.356 [0] ScheduleResetCommands
+2026-03-11 17:55:57.356 [1] ClearPendingCommands
+2026-03-11 17:55:57.356 [4] BuildCommandsForBrowser
+2026-03-11 17:55:59.842 [70] AppendCommandsWithReset
+2026-03-11 17:55:59.842 [0] TruncateOrOpenFile
+2026-03-11 17:55:59.842 [0] OpenAndWriteHeader
+2026-03-11 17:55:59.843 [0] OpenAndWriteHeader done
+2026-03-11 17:55:59.843 [0] TruncateOrOpenFile done
+2026-03-11 17:56:02.555 [1] AppendCommands
+2026-03-11 17:56:05.921 [1] AppendCommands
+2026-03-11 17:56:12.948 [1] AppendCommands
+2026-03-11 17:56:18.062 [9] AppendCommands
+2026-03-11 17:56:22.296 [0] ScheduleResetCommands
+2026-03-11 17:56:22.296 [1] ClearPendingCommands
+2026-03-11 17:56:22.296 [4] BuildCommandsForBrowser
+2026-03-11 17:56:24.095 [68] AppendCommandsWithReset
+2026-03-11 17:56:24.095 [0] TruncateOrOpenFile
+2026-03-11 17:56:24.095 [0] OpenAndWriteHeader
+2026-03-11 17:56:24.096 [0] OpenAndWriteHeader done
+2026-03-11 17:56:24.096 [0] TruncateOrOpenFile done
+2026-03-11 17:56:28.157 [1] AppendCommands
+2026-03-11 17:56:38.364 [9] AppendCommands
+2026-03-11 17:56:44.028 [0] ScheduleResetCommands
+2026-03-11 17:56:44.028 [1] ClearPendingCommands
+2026-03-11 17:56:44.028 [4] BuildCommandsForBrowser
+2026-03-11 17:56:45.148 [70] AppendCommandsWithReset
+2026-03-11 17:56:45.148 [0] TruncateOrOpenFile
+2026-03-11 17:56:45.148 [0] OpenAndWriteHeader
+2026-03-11 17:56:45.148 [0] OpenAndWriteHeader done
+2026-03-11 17:56:45.148 [0] TruncateOrOpenFile done
+2026-03-11 17:56:47.660 [1] AppendCommands
+2026-03-11 17:56:52.216 [1] AppendCommands
+2026-03-11 17:56:57.344 [0] Flush done
+2026-03-11 17:57:49.851 [1] AppendCommands
+2026-03-11 17:58:01.861 [7] AppendCommands
+2026-03-11 17:58:04.985 [1] AppendCommands
+2026-03-11 17:58:09.804 [1] AppendCommands
+2026-03-11 17:58:12.950 [0] ScheduleResetCommands
+2026-03-11 17:58:12.950 [0] ClearPendingCommands
+2026-03-11 17:58:12.950 [4] BuildCommandsForBrowser
+2026-03-11 17:58:15.451 [70] AppendCommandsWithReset
+2026-03-11 17:58:15.451 [0] TruncateOrOpenFile
+2026-03-11 17:58:15.451 [0] OpenAndWriteHeader
+2026-03-11 17:58:15.452 [0] OpenAndWriteHeader done
+2026-03-11 17:58:15.452 [0] TruncateOrOpenFile done
+2026-03-11 17:58:18.570 [1] AppendCommands
+2026-03-11 17:58:23.390 [1] AppendCommands
+2026-03-11 17:58:27.558 [7] AppendCommands
+2026-03-11 17:58:30.695 [1] AppendCommands
+2026-03-11 17:58:35.509 [1] AppendCommands
+2026-03-11 17:58:39.065 [0] ScheduleResetCommands
+2026-03-11 17:58:39.065 [0] ClearPendingCommands
+2026-03-11 17:58:39.065 [4] BuildCommandsForBrowser
+2026-03-11 17:58:41.566 [70] AppendCommandsWithReset
+2026-03-11 17:58:41.566 [0] TruncateOrOpenFile
+2026-03-11 17:58:41.566 [0] OpenAndWriteHeader
+2026-03-11 17:58:41.566 [0] OpenAndWriteHeader done
+2026-03-11 17:58:41.566 [0] TruncateOrOpenFile done
+2026-03-11 17:58:44.696 [1] AppendCommands
+2026-03-11 17:58:47.351 [1] AppendCommands
+2026-03-11 17:58:47.353 [0] Flush done
+2026-03-11 17:58:55.992 [7] AppendCommands
+2026-03-11 17:58:59.127 [1] AppendCommands
+2026-03-11 17:59:03.932 [1] AppendCommands
+2026-03-11 17:59:06.711 [0] ScheduleResetCommands
+2026-03-11 17:59:06.712 [0] ClearPendingCommands
+2026-03-11 17:59:06.712 [4] BuildCommandsForBrowser
+2026-03-11 17:59:09.212 [70] AppendCommandsWithReset
+2026-03-11 17:59:09.212 [0] TruncateOrOpenFile
+2026-03-11 17:59:09.212 [0] OpenAndWriteHeader
+2026-03-11 17:59:09.212 [0] OpenAndWriteHeader done
+2026-03-11 17:59:09.212 [0] TruncateOrOpenFile done
+2026-03-11 17:59:12.346 [1] AppendCommands
+2026-03-11 17:59:17.151 [1] AppendCommands
+2026-03-11 17:59:21.623 [7] AppendCommands
+2026-03-11 17:59:24.749 [1] AppendCommands
+2026-03-11 17:59:29.551 [1] AppendCommands
+2026-03-11 17:59:32.546 [1] AppendCommands
+2026-03-11 17:59:35.095 [0] ScheduleResetCommands
+2026-03-11 17:59:35.095 [0] ClearPendingCommands
+2026-03-11 17:59:35.095 [4] BuildCommandsForBrowser
+2026-03-11 17:59:37.597 [70] AppendCommandsWithReset
+2026-03-11 17:59:37.597 [0] TruncateOrOpenFile
+2026-03-11 17:59:37.597 [0] OpenAndWriteHeader
+2026-03-11 17:59:37.597 [0] OpenAndWriteHeader done
+2026-03-11 17:59:37.597 [0] TruncateOrOpenFile done
+2026-03-11 17:59:40.707 [1] AppendCommands
+2026-03-11 17:59:45.531 [1] AppendCommands
+2026-03-11 17:59:49.331 [7] AppendCommands
+2026-03-11 17:59:52.459 [1] AppendCommands
+2026-03-11 17:59:53.493 [0] Flush done
+2026-03-11 17:59:57.268 [1] AppendCommands
+2026-03-11 18:00:00.485 [0] ScheduleResetCommands
+2026-03-11 18:00:00.485 [1] ClearPendingCommands
+2026-03-11 18:00:00.485 [4] BuildCommandsForBrowser
+2026-03-11 18:00:00.819 [70] AppendCommandsWithReset
+2026-03-11 18:00:00.819 [0] TruncateOrOpenFile
+2026-03-11 18:00:00.819 [0] OpenAndWriteHeader
+2026-03-11 18:00:00.820 [0] OpenAndWriteHeader done
+2026-03-11 18:00:00.820 [0] TruncateOrOpenFile done
+2026-03-11 18:00:00.823 [0] CommandStorageBackend done
+2026-03-12 02:37:03.211 [0] InitSessionLog done
+2026-03-12 02:37:03.212 [1] New session 25.12.5.693 (spaces: 1)
+2026-03-12 02:37:03.212 [0] ScheduleResetCommands
+2026-03-12 02:37:03.212 [0] ClearPendingCommands
+2026-03-12 02:37:03.214 [0] RegisterProfile background mode
+2026-03-12 02:37:03.221 [1] AddKeepAlive: keep_alives=2
+2026-03-12 02:37:03.221 [0] Request last session windows
+2026-03-12 02:37:03.221 [0] ReadLastSessionCommands
+2026-03-12 02:37:03.221 [3]   SessionState (3)
+2026-03-12 02:37:03.222 [0]     13417725600819946: 138
+2026-03-12 02:37:03.222 [0]     13417725577597467: 189
+2026-03-12 02:37:03.222 [0]     13417705048802669: 112
+2026-03-12 02:37:03.222 [1]   Init
+2026-03-12 02:37:03.225 [0]   Init done
+2026-03-12 02:37:03.225 [0]   ReadCommandsFromFile
+2026-03-12 02:37:03.225 [0]   ReadCommandsFromFile done: 138 (70)
+2026-03-12 02:37:03.225 [0] ReadLastSessionCommands done
+2026-03-12 02:37:03.225 [1] GetLastSession synchronously
+2026-03-12 02:37:03.239 [0] OnGotSession: windows=1, tabs=4, pinned=0, ignored=0, ignored_pinned=0, spaces=1
+2026-03-12 02:37:03.239 [0] IsReadyToProcessSessionWindows
+2026-03-12 02:37:03.241 [0] IsReadyToProcessSessionWindows
+2026-03-12 02:37:03.242 [0] OnGotSession(apps): windows=0, tabs=0, pinned=0, ignored=0, ignored_pinned=0, spaces=0
+2026-03-12 02:37:03.242 [1] IsReadyToProcessSessionWindows
+2026-03-12 02:37:03.242 [0] GetLastSession synchronously done
+2026-03-12 02:37:03.242 [1] AddKeepAlive: keep_alives=2
+2026-03-12 02:37:03.267 [0] WindowOpened
+2026-03-12 02:37:03.267 [1] OnSpaceAdded: 1381450859
+2026-03-12 02:37:03.267 [1] OnActiveSpaceChanged
+2026-03-12 02:37:03.267 [1] RestoreSpaces
+2026-03-12 02:37:03.270 [1] OnTabInsertedAt: tabs=1, pinned=0, space=1381450859
+2026-03-12 02:37:03.275 [0] ActiveTabChanged
+2026-03-12 02:37:03.291 [1] OnTabInsertedAt: tabs=2, pinned=0, space=1381450859
+2026-03-12 02:37:03.293 [1] OnTabInsertedAt: tabs=3, pinned=0, space=1381450859
+2026-03-12 02:37:03.295 [1] OnTabInsertedAt: tabs=4, pinned=0, space=1381450859
+2026-03-12 02:37:03.296 [0] Sync shared tabs in spaces
+2026-03-12 02:37:03.298 [1] OnTabInsertedAt: tabs=5, pinned=0, space=1381450859
+2026-03-12 02:37:03.298 [4] ActiveTabChanged
+2026-03-12 02:37:03.303 [0] ! SkipEntry
+2026-03-12 02:37:03.303 [0] Session restored
+2026-03-12 02:37:03.306 [0] OnWindowsAndTabsRestored
+2026-03-12 02:37:03.306 [0] ! LostTabs=1; LostPinnedTabs=0
+2026-03-12 02:37:03.306 [1] RemoveKeepAlive: keep_alives=1
+2026-03-12 02:37:03.307 [1] Launch
+2026-03-12 02:37:07.022 [2] ActiveTabChanged
+2026-03-12 02:37:07.384 [182] AppendCommandsWithReset
+2026-03-12 02:37:07.384 [0] TruncateOrOpenFile
+2026-03-12 02:37:07.384 [0] OpenAndWriteHeader
+2026-03-12 02:37:07.385 [0] OpenAndWriteHeader done
+2026-03-12 02:37:07.385 [0] TruncateOrOpenFile done
+2026-03-12 02:37:07.391 [18] AddKeepAlive: keep_alives=2
+2026-03-12 02:37:07.391 [18] RemoveKeepAlive: keep_alives=1
+2026-03-12 02:37:10.108 [0] ActiveTabChanged
+2026-03-12 02:37:10.571 [2] ActiveTabChanged
+2026-03-12 02:37:12.608 [10] AppendCommands
+2026-03-12 02:37:18.449 [1] AppendCommands
+2026-03-12 02:37:30.532 [3] AppendCommands
+2026-03-12 02:37:36.237 [1] AppendCommands
+2026-03-12 02:38:10.110 [0] Flush done
+2026-03-12 02:58:16.668 [1] AppendCommands
+2026-03-12 02:59:14.179 [0] Flush done
+2026-03-12 04:37:08.029 [6] AddKeepAlive: keep_alives=2
+2026-03-12 05:46:30.326 [1] AppendCommands
+2026-03-12 05:46:33.123 [1] WindowClosing: tabs=5, pinned=0, spaces=1, shutdown_type=0
+2026-03-12 05:46:33.136 [1] WindowClosing: tabs=0, pinned=0, spaces=1, shutdown_type=0
+2026-03-12 05:46:33.143 [16] AddKeepAlive: keep_alives=3
+2026-03-12 05:46:33.143 [16] RemoveKeepAlive: keep_alives=2
+2026-03-12 05:46:33.146 [0] WindowClosed
+2026-03-12 05:46:33.148 [1] RemoveKeepAlive: keep_alives=1

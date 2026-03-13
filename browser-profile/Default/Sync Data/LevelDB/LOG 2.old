@@ -1,0 +1,28 @@
+2026/03/11-22:41:03.276 4a5c File C:\Project\pacper\browser-profile\Default\Sync Data\LevelDB is locked for recovering successfully
+2026/03/11-22:41:03.281 4a5c Reusing MANIFEST C:\Project\pacper\browser-profile\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/03/11-22:41:03.281 4a5c Recovering log #71
+2026/03/11-22:41:03.282 4a5c Reusing old log C:\Project\pacper\browser-profile\Default\Sync Data\LevelDB/000071.log 
+2026/03/11-22:43:28.170 49e0 Level-0 table #76: started
+2026/03/11-22:43:28.173 49e0 Level-0 table #76: 106950 bytes OK
+2026/03/11-22:43:28.175 49e0 Delete type=0 #71
+2026/03/11-22:50:25.068 49e0 Level-0 table #78: started
+2026/03/11-22:50:25.074 49e0 Level-0 table #78: 243166 bytes OK
+2026/03/11-22:50:25.076 49e0 Delete type=0 #75
+2026/03/11-22:53:42.711 4a5c Level-0 table #80: started
+2026/03/11-22:53:42.714 4a5c Level-0 table #80: 237791 bytes OK
+2026/03/11-22:53:42.716 4a5c Delete type=0 #77
+2026/03/11-22:56:44.031 4a5c Level-0 table #82: started
+2026/03/11-22:56:44.034 4a5c Level-0 table #82: 211969 bytes OK
+2026/03/11-22:56:44.036 4a5c Delete type=0 #79
+2026/03/11-22:56:44.036 4a5c Compacting 4@0 + 1@1 files
+2026/03/11-22:56:44.039 4a5c Generated table #83@0: 34 keys, 11207 bytes
+2026/03/11-22:56:44.039 4a5c Compacted 4@0 + 1@1 files => 11207 bytes
+2026/03/11-22:56:44.041 4a5c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/11-22:56:44.041 4a5c Delete type=2 #73
+2026/03/11-22:56:44.041 4a5c Delete type=2 #76
+2026/03/11-22:56:44.042 4a5c Delete type=2 #78
+2026/03/11-22:56:44.042 4a5c Delete type=2 #80
+2026/03/11-22:56:44.042 4a5c Delete type=2 #82
+2026/03/11-23:00:00.873 490c Deletion DBImpl for C:\Project\pacper\browser-profile\Default\Sync Data\LevelDB, waiting for background work finished
+2026/03/11-23:00:00.873 490c Deletion DBImpl for C:\Project\pacper\browser-profile\Default\Sync Data\LevelDB, background work finished
+2026/03/11-23:00:00.873 490c File C:\Project\pacper\browser-profile\Default\Sync Data\LevelDB unlocked successfully

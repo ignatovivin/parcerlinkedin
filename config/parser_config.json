@@ -1,0 +1,31 @@
+{
+  "segment": "fitness centers Russia",
+  "role_patterns": [
+    "chief product officer",
+    "chief executive officer",
+    "chief operating officer",
+    "general manager",
+    "managing director",
+    "product manager",
+    "head of product",
+    "product owner",
+    "founder",
+    "co-founder",
+    "ceo",
+    "cpo",
+    "coo",
+    "director",
+    "manager",
+    "директор",
+    "руководитель",
+    "управляющий",
+    "менеджер"
+  ],
+  "profile_html_dir": "samples/profiles/html",
+  "contact_txt_dir": "samples/profiles/contact/txt",
+  "contact_html_dir": "samples/profiles/contact/html",
+  "max_contacts": 50,
+  "score_threshold": 40,
+  "output": "contacts.json",
+  "text_output": "results.txt"
+}

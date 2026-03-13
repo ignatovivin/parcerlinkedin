@@ -1,0 +1,7 @@
+2026/03/11-22:41:03.277 4998 File C:\Project\pacper\browser-profile\Default\Site Characteristics Database is locked for recovering successfully
+2026/03/11-22:41:03.280 4998 Reusing MANIFEST C:\Project\pacper\browser-profile\Default\Site Characteristics Database/MANIFEST-000001
+2026/03/11-22:41:03.281 4998 Recovering log #3
+2026/03/11-22:41:03.282 4998 Reusing old log C:\Project\pacper\browser-profile\Default\Site Characteristics Database/000003.log 
+2026/03/11-23:00:00.871 48fc Deletion DBImpl for C:\Project\pacper\browser-profile\Default\Site Characteristics Database, waiting for background work finished
+2026/03/11-23:00:00.871 48fc Deletion DBImpl for C:\Project\pacper\browser-profile\Default\Site Characteristics Database, background work finished
+2026/03/11-23:00:00.872 48fc File C:\Project\pacper\browser-profile\Default\Site Characteristics Database unlocked successfully

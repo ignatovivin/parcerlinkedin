@@ -1,0 +1,6 @@
+2026/03/10-16:36:41.945 6060 File C:\Project\pacper\browser-profile\Default\Extension Rules is locked for recovering successfully
+2026/03/10-16:36:41.945 6060 Creating DB C:\Project\pacper\browser-profile\Default\Extension Rules since it was missing.
+2026/03/10-16:36:41.962 6060 Reusing MANIFEST C:\Project\pacper\browser-profile\Default\Extension Rules/MANIFEST-000001
+2026/03/10-16:41:45.518 484c Deletion DBImpl for C:\Project\pacper\browser-profile\Default\Extension Rules, waiting for background work finished
+2026/03/10-16:41:45.518 484c Deletion DBImpl for C:\Project\pacper\browser-profile\Default\Extension Rules, background work finished
+2026/03/10-16:41:45.518 484c File C:\Project\pacper\browser-profile\Default\Extension Rules unlocked successfully

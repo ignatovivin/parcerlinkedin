@@ -1,0 +1,9 @@
+2026/03/11-22:41:03.299 4c40 File C:\Project\pacper\browser-profile\Default\Local Storage\leveldb is locked for recovering successfully
+2026/03/11-22:41:03.304 4c40 Reusing MANIFEST C:\Project\pacper\browser-profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/11-22:41:03.305 4c40 Recovering log #21
+2026/03/11-22:41:03.306 4c40 Reusing old log C:\Project\pacper\browser-profile\Default\Local Storage\leveldb/000021.log 
+2026/03/11-23:00:00.877 a6c Level-0 table #25: started
+2026/03/11-23:00:00.877 4c4c Deletion DBImpl for C:\Project\pacper\browser-profile\Default\Local Storage\leveldb, waiting for background work finished
+2026/03/11-23:00:00.882 a6c Level-0 table #25: 40684 bytes OK
+2026/03/11-23:00:00.882 4c4c Deletion DBImpl for C:\Project\pacper\browser-profile\Default\Local Storage\leveldb, background work finished
+2026/03/11-23:00:00.883 4c4c File C:\Project\pacper\browser-profile\Default\Local Storage\leveldb unlocked successfully

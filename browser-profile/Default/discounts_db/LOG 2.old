@@ -1,0 +1,4 @@
+2026/03/11-22:41:03.285 4ab4 File C:\Project\pacper\browser-profile\Default\discounts_db is locked for recovering successfully
+2026/03/11-22:41:03.285 4ab4 Deletion DBImpl for C:\Project\pacper\browser-profile\Default\discounts_db, waiting for background work finished
+2026/03/11-22:41:03.285 4ab4 Deletion DBImpl for C:\Project\pacper\browser-profile\Default\discounts_db, background work finished
+2026/03/11-22:41:03.285 4ab4 File C:\Project\pacper\browser-profile\Default\discounts_db unlocked successfully

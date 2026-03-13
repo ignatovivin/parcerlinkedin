@@ -1,0 +1,7 @@
+2026/03/11-22:41:03.735 49d4 File C:\Project\pacper\browser-profile\Default\IndexedDB\https_brontp.yandex.ru_0.indexeddb.leveldb is locked for recovering successfully
+2026/03/11-22:41:03.736 49d4 Reusing MANIFEST C:\Project\pacper\browser-profile\Default\IndexedDB\https_brontp.yandex.ru_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/11-22:41:03.736 49d4 Recovering log #3
+2026/03/11-22:41:03.737 49d4 Reusing old log C:\Project\pacper\browser-profile\Default\IndexedDB\https_brontp.yandex.ru_0.indexeddb.leveldb/000003.log 
+2026/03/11-23:00:00.874 49d0 Deletion DBImpl for C:\Project\pacper\browser-profile\Default\IndexedDB\https_brontp.yandex.ru_0.indexeddb.leveldb, waiting for background work finished
+2026/03/11-23:00:00.874 49d0 Deletion DBImpl for C:\Project\pacper\browser-profile\Default\IndexedDB\https_brontp.yandex.ru_0.indexeddb.leveldb, background work finished
+2026/03/11-23:00:00.876 49d0 File C:\Project\pacper\browser-profile\Default\IndexedDB\https_brontp.yandex.ru_0.indexeddb.leveldb unlocked successfully

@@ -1,0 +1,1072 @@
+0 уведомлений
+Перейти к основному контенту
+Не удаётся отправить сообщение по одному из ваших адресов эл. почты. Обновите или подтвердите свой адрес эл. почты. Подробнее
+Главная
+Сеть
+Вакансии
+Сообщения
+21
+Уведомления
+Профиль
+Для бизнеса
+
+Eugene Abramenko
+
+I turn initiatives into structured, revenue-oriented systems
+
+См. мои услуги
+Отправить сообщение
+Eugene Abramenko
+
+· 1-й
+
+I turn initiatives into structured, revenue-oriented systems
+
+Greater Antalya
+
+·
+
+Контактные сведения
+
+SoulPlace Inc.
+
+Higher School of Economics
+
+18 336 отслеживающих
+
+·
+
+Более 500 контактов 
+
+Konstantin, Daria и еще 123 общих контакта
+
+Отправить сообщение
+См. мои услуги
+Основные сведения
+
+Eugene отмечает профессиональный юбилей – 2 года в компании SoulPlace Inc.
+
+Отправить сообщение
+Общие сведения
+
+I build execution structure for funded initiatives.
+
+When there is budget and responsibility, I assemble the operating backbone that turns plans into coordinated execution.
+
+I recruit strong people, define ownership, establish execution cadence, and connect daily work to clear financial logic.
+
+Teams operate with clarity.
+Progress becomes measurable.
+Resources translate into business results.
+
+My role is to build a system that produces outcomes stakeholders can see, track, and scale.
+
+If you are accountable for launching or restructuring an initiative and want it to operate with transparency and financial discipline — let’s talk.
+… развернуть
+
+Основные навыки
+
+Product managment • Artificial Intelligence (AI) • Team Leadership • Product Discovery • product strategy
+
+Услуги
+
+Execution Architect for Funded Digital & IT Initiatives
+
+For founders, directors and product leaders responsible for delivering results under pressure.
+
+I design and implement execution systems that align product, development and business around measurable outcomes.
+… развернуть
+
+Бизнес-консалтинг
+
+Консалтинг в области управления
+
+Маркетинговая стратегия
+
+Развитие лидерских качеств
+
+Управление проектами
+
+Стратегическое планирование
+
+Показать все
+Рекомендовано
+
+Публикация
+
+Case: Building a Media & Esports Operation from Zero
+
+Context:
+An investor-backed initiative aimed to build a media business in esports — including studio production, streaming, traffic, and monetization.
+There was funding and ambition — but no team, no structure, and no operating model.
+
+What I did:
+• Built the organizational structure from scratch
+ • Hired and assembled the full core team (hosts, video production, technical staff, traffic team)
+ • Defined roles, ownership boundaries, and execution workflows
+ • Established regular production and streaming cadence
+ • Integrated content, traffic acquisition, and monetization into one operating system
+ • Created financial model (P&L, cost structure, growth planning)
+
+Results:
+• Fully operational esports studio launched
+ • Stable production and content pipeline established
+ • Clear ownership and execution structure implemented
+ • Business became structurally manageable and scalable
+
+2
+
+Публикация
+
+Case: Turning a Strategic AI Product into Measurable Impact
+
+EPAM Systems — ML Matching Platform (100K+ internal users)
+
+Context:
+The company was building an internal ML matching product.
+The team focused on real-time prediction speed, while actual user value wasn’t clearly measured.
+Leadership needed results — not technical progress.
+
+What I did:
+• Reframed the product focus from “real-time speed” to measurable relevance
+ • Introduced a value metric (Proposal Rate) directly tied to user action
+ • Rebuilt roadmap around impact-driven priorities
+ • Structured backlog and delivery around measurable outcomes
+ • Led cross-functional team (DS, BE, DevOps, QA) toward value-first execution
+
+Results:
+• Product usage doubled within 6 months
+ • Matching relevance significantly improved
+ • Delivery became focused on measurable business outcomes
+ • Product direction stabilized and aligned with value
+
+Публикация
+
+Case: Launching a New Credit Interface Under Deadline Pressure
+
+Moneycare — FinTech Credit Marketplace
+
+Context:
+The company needed to launch a new operator interface powered by an updated credit algorithm before the high season (December).
+ Development was fragmented, priorities constantly shifted, and responsibility boundaries were unclear.
+ The CEO required visibility and predictable delivery.
+
+What I did:
+• Separated technical ownership between development leads to eliminate internal bottlenecks
+ • Established product-level prioritization aligned with business value
+ • Unified communication (Slack + Jira integration) to centralize execution
+ • Structured rollout plan and migration metrics for controlled adoption
+ • Became the execution bridge between CEO and development
+
+Results:
+• New interface launched before the high season
+ • 60% DAU migrated by deadline
+ • Full migration completed within the next cycle
+ • Scope drop reduced significantly
+ • Delivery became transparent and predictable for the CEO
+
+3
+
+Публикация
+
+Вывел два продукта в плюс, а потом продал. Почему не стал развивать дальше — рассказываю
+
+Когда мне в очередной раз говорят: «А чё ты не свой продукт пушишь, если ты такой умный?» — я вспоминаю один кейс, в котором мы всё сделали правильно, но не стали “идти до конца” — и это было мудрое решение, как выяснилось.
+
+У нас в SoulPlace были 2 ТГ-бота, которые предоставляли доступ к элементам для дизайнеров и монтажеров для стран с ограниченными платёжными системами.
+
+ Ценностное предложение: доступ без лишней головной боли, через телегу, в розницу, без корпоративных подписок и карт.
+Но был нюанс: оба продукта работали то в ноль, то в минус.
+
+Что сделал:
+ – разобрал статистику: кто платит, сколько потребляет, когда уходит
+ – провёл сегментацию и убрал “халяву”, оставив только 1 бесплатный элемент (чтобы проверить, что сервис реально работает)
+ – переупаковал тарифы так, чтобы они соответствовали реальному поведению платящих
+ – убрал неэффективные источники трафика (контекст с высоким CAC и быстрым черном)
+ – усилил органику и рефералку
+
+📈 В результате:
+ – вырос ARPU
+ – снизилась себестоимость
+ – продукты вышли в прибыль
+
+❗️Но мы не стали их развивать дальше.
+
+Почему?
+ – мы понимали, что рост замедлился: 80% рынка уже съедено, оставшееся — через непропорциональные усилия
+ – продукт находился в “серой зоне” с точки зрения compliance
+ – на горизонте были более чистые и масштабируемые продуктовые идеи, в которые нужны были деньги
+
+В итоге мы подготовили продукты к продаже и продали их в лизинг на Х0 млн рублей. Без инвесторов, без команды из 20 человек, без лишнего хайпа. Просто сухой расчёт: вытянуть — продать — идти дальше.
+
+📌 Мораль:
+ Не каждый продукт надо “развивать до конца”.
+
+ Иногда лучший рост — это экзит. Не все кейсы обязаны заканчиваться Y Combinator и декой на 30 слайдов. Иногда они заканчиваются тем, что ты просто делаешь деньги и уходишь дальше.
+
+10
+
+Публикация
+
+Multiple growths for your hiring product!
+
+Hi! My name is Eugene, and I specialize in growing hiring and staffing products. I doubled the usage and relevance rate of AI-based position/candidate matching product in a global outsourcing IT company in 2022. 
+
+I can make this or more impressive results for your product and company!
+
+What I have in my background to do that: 
+
+12 years of experience in management in IT and Digital companies
+4 years in the HRtech domain
+2 years in AI-based products
+1 pet HRtech project 
+
+I am eager to provide multiple revenue and profit growth for HR Tech products!
+
+I would gladly join your company as Head of Product or CPO.
+
+#hrtech #ai #ml #productmanager #headofproduct #chiefproductofficer 
+
+6 · 10 комментариев
+
+См. все избранные элементы
+Действия
+
+18 336 отслеживающих
+
+Публикации
+Комментарии
+Изображения
+
+Eugene Abramenko
+
+ 
+ • 1-й
+
+I turn initiatives into structured, revenue-oriented systems
+
+См. мои услуги
+
+1 дн. • 
+
+Нихуа не понятно!
+
+Часто слышу такой фидбек на свои сайты, оформления линка, презы о себе. Как я сука только не переделывал их, вы бы знали. И цифры там, и факты, и кратко, и не кратко. Я уже не знаю как изъебнуться чтобы понятно было.
+
+И что я делаю, и как и с таймлайнами, и кейсы, и результаты, и все что хочешь, милый мой. Все равно. Нихуя не понятно. Но я так то и не семечками на базаре торгую, чтобы все понятно было всем подряд, да еще и с первого взгляда.
+
+Что меня больше поражает - так это фидбек в стиле того, что надо указывать как мои услуги влияют на прибыль. Продавай я натальные карты или создание hr-бренда, я бы еще понял, что там прямую связь надо еще увидеть, и нужно это показать и все такое.
+
+Но у меня возникают нихуя себе такие вопросы, если люди не понимают связи между организацией реализации бизнес-идеи и конечным финансовым результатом. Вот я даже не знаю как объяснить, честно. Это вроде как если включишь фанарь - будет свет. Не включишь - не будет. 
+
+Нет бизнеса, сделали, появился бизнес. Как еще объяснить? Лично для меня странно, что люди которые уже запускали проекты не понимают этой связи. Или даже те, кто хотя бы собирается. Как они интересно решили, что все будет работать? Само навайбкодится? Возникнет по моновению волшебной палочки из нихуя? Сим салабим! Ахалай-махалай! По щучьему велению, блять!
+
+Вот скажите мне, как можно не понять, что тут написано? М? https://lnkd.in/dsr9RB-c
+… развернуть
+
+Execution Architect for Funded Digital & IT Initiatives
+Execution Architect for Funded Digital & IT Initiatives
+
+executionarchitect.tech
+
+8 реакций
+8
+
+8 комментариев
+8 комментариев
+
+Нравится
+Комментировать
+Поделиться
+Отправить
+
+Eugene Abramenko
+
+ 
+ • 1-й
+
+I turn initiatives into structured, revenue-oriented systems
+
+См. мои услуги
+
+2 дн. • 
+
+Большинство стартаперов не признаются себе в этом!
+
+Ударение добавьте по вкусу. Однако есть одна вещь, которую люди, начинающие свой стартап прячут от собственного разума. Вещь простая. Они хотят получить инвест и пополучать зепку пока "пилят свой продукт". А не сделать так чтобы эти средства вернулись и кратно преумножились.
+
+Понять их просто. Вероятность статистическая взлета стартапа - сильно ниже 10%. А значит, скорее всего твой проект останется на свалке истории. А на его "пиление" могут уйти годы. И желательно эти годы жить хорошо. 
+
+Сделать же из ничего бизнес, который будет приносить столько денег, чтобы просто окупать жизнь фаундеров - уже задача со звездочкой. Это гораздо сложнее и труднее, чем нежели грезить о больших иксах, навайбкодя себе какую-то шляпу. Которую может сделать ровно такой же чувак в соседней квартире. Создавать деки инвесторские и подаваться в аксели с надеждой что вот-вот сейчас мы получим инвест и как заживем.
+
+Инвесторы выкупают этот вайб. Они чувствуют, что вы хотите просто пополучать зепку, а потом - ну как сложится. А сложится то скорее всего херово, статистику они тоже знают. 
+
+Это когнитивное искажение фаундеров не дает им начать мыслить в нужную сторону. А именно в создание бизнеса, и затем превращение его в венчурный стартап. И поэтому начинают не с того конца.
+… развернуть
+
+7 реакций
+7
+
+Нравится
+Комментировать
+Поделиться
+Отправить
+
+Eugene Abramenko
+
+ 
+ • 1-й
+
+I turn initiatives into structured, revenue-oriented systems
+
+См. мои услуги
+
+1 нед. • 
+
+Я получил большое количество комментов на пост про "в резюме ты Лев Толстой"
+
+Беда только в том, что большая часть этих комментариев была именно от соискателей, которые либо констатировали факт, либо обвиняли что мол "сам виноват, за что боролись на то и напоролись". Либо придумывали пути. И часто повторяли те же ошибки работодателей, которые они допускают сейчас.
+
+Например, дать километровое тестовое до общения с ЛПР или в конце вакансии написать какое-нибудь кодовое задание, чтобы опять же отсеять. 
+
+Я же искал немного другое. Я искал совета тех, кто реально нанимал себе людей в последнее время о том как они справлялись с указанной мной проблемой. Такие ответы я тоже получал. Жаль, что они были исчезающе редки. Из чего я делаю неутешительный вывод о том, что люди, нужные мне для решения задачи - просто не видят мой пост по тем или иным причинам.
+
+Либо их в целом статистически мало. И они вообще не читают это линкединовское нытье. Либо именно у меня в подписчиках их нет (это вряд ли, у меня их 18000, и среди них есть топ-менеджмент в значимом количестве, я проверял)
+… развернуть
+
+6 реакций
+6
+
+1 комментарий
+1 комментарий
+
+Нравится
+Комментировать
+Поделиться
+Отправить
+
+Eugene Abramenko
+
+ 
+ • 1-й
+
+I turn initiatives into structured, revenue-oriented systems
+
+См. мои услуги
+
+1 нед. • 
+
+I've added media to my service page. Check out my service page to see examples of my work and to learn more about my services.
+#OpenForBusiness
+… развернуть
+
+Показать перевод
+
+Бизнес-консалтинг, Консалтинг в области управления, Маркетинговая стратегия, Развитие лидерских качеств, Управление проектами и Стратегическое планирование
+
+Поставщик: Eugene Abramenko
+
+Просмотреть услуги
+Нравится
+Комментировать
+Поделиться
+Отправить
+
+Eugene Abramenko
+
+ 
+ • 1-й
+
+I turn initiatives into structured, revenue-oriented systems
+
+См. мои услуги
+
+1 нед. • 
+
+В резюме ты - Лев Толстой, а на деле - хуй простой!
+
+Я честно поражаюсь как сейчас наниматели умудряются нанимать людей. На мой взгляд, едиственный способ сейчас найти нормального специалиста  - это взять знакомого у которого он есть и спросить: "А ты жопу ставишь, что он нормальный?" И если он ответит "да", то тогда звать на собес того человека.
+
+И с ним уже предметно разговаривать. И там то можно не сойтись по "калчерал блять фит". А они так то на деревьях не растут. Почему так?
+
+А вы попробуйте, даже точно описав позицию выложить ее на какой-нибудь работный сайт, пускай и специализированный. Ну да, ты точно составишь описании, ИИ блять прикрутишь. Трешолд по метч скору с резюме укажешь.
+
+Но тебе прилетит 500 откликов, у всех резюме под твою позицию переписано, у всех индивидуальные сопроводы. И на словах все Львы Толстые. По резюме жених - хоть в гроб клади. Кого из них выбирать  - хз.
+
+Типо тех, у кого нет красных флагов? Ну вы серьезно? Зачем мне такие нужны? Красные флаги есть у всех, а пройдут только те, кто умеет их грамотно скрывать. С улицы нанимать котов в мешке - нет, спасибо.
+
+Валидация тестовыми? А проверять кто будет весь этот ИИ-написанный буллшит? Снова ИИ? Да, только не ИИ отвечать потом если этот гражданин хороший мне нахуевертит в БД дичи несусветной или под статью подведет. 
+
+Ну допустим на собесе я отвалидирую сам кого надо и как надо без тестовых этих вонючих. А звать то кого на собес? 
+
+Расскажите как вы эту проблему решаете
+
+… развернуть
+
+65 реакций
+65
+
+68 комментариев
+68 комментариев
+
+Нравится
+Комментировать
+Поделиться
+Отправить
+
+Eugene Abramenko
+
+ 
+ • 1-й
+
+I turn initiatives into structured, revenue-oriented systems
+
+См. мои услуги
+
+1 нед. • 
+
+Судьба менеджмента в эпоху ИИ
+
+Я вот замечаю неоднократно, как многие фаундеры хотят "избавиться" от менеджеров. Мол, раньше их терпели как неизбежное зло, но вот теперь - оторвемся. Это было и в эпоху цифровизации, и раньше. И сейчас, в эпоху ИИ менеджмент пытаются заменить.
+
+Как пытаются. Например, навесить на менеджера хендз-он обязанности по именно созданию софта, дата-аналитике, и всему прочему. Ну раз есть ИИ, типо пускай теперь за всех и отдувается, ведь "руководить все умеют"
+
+"Руководить все умеют" - это вечная песня. Каждый матрос лучше капитана знает куда корабль должен идти.
+
+Но вот с чем по факту мы сталкиваемся. Если менеджер это менеджер, то заставить его забивать гвозди ИИ-молотком можно, но не с таким качеством, как это сделает тот специалист который и должен забивать гвоздь.
+
+Тогда фаундер приходит к выводу: а такие мне не нужны. Окей, допустим. Но что происходит дальше. Дальше, либо ему самому приходится забивать гвозди ИИ-молотком, либо создавать систему спецов, которые это делают и управлять ей. Но тогда придется потом зеркалу предъявлять претензии на тему того, что все криво и ничего не работает. Или уповать на то, что результата можно будет добиться без системы управления.
+
+Что конечно же, будет очень дорогой ошибкой, зато ценным опытом.
+
+На мой взгляд, те менеджеры, которые "менеджели" всякую фигню и были "клеем" - вот такие точно отвалятся. А те, кто создают управленческую систему и управляют ею - такие будут в цене.
+… развернуть
+
+11 реакций
+11
+
+1 комментарий
+1 комментарий
+
+Нравится
+Комментировать
+Поделиться
+Отправить
+
+Eugene Abramenko
+
+ 
+ • 1-й
+
+I turn initiatives into structured, revenue-oriented systems
+
+См. мои услуги
+
+1 нед. • 
+
+Я больше не спорю с "несогласными" комментаторами
+
+У меня раньше было ярое желание защитить свою позицию у меня в комментариях. Особенно, когда несогласный комментатор - это тот кто к моему возрасту "в жизни сильно больше добился" чем я. Например, у меня был пост про работу, и мой тезис был в том, что если чел не может найти работу год - это не его вина. 
+
+Были люди, которые я точно знаю что сильно, в десятки раз богаче меня, и они были не согласны. Они комментили не тут, а в одном специальном чате в ТГ. Знаете че я сделал?
+
+Ничего, блять!
+
+Почему? Очень просто. Я все свои мысли уже изложил. Из-за того, что человек, сильно больше добившийся с ними не согласен - эти мысли не меняются. (Почему они не меняются из-за этого, я могу отдельно рассказать для особо страждущих. Давайте вы мне в ТГ напишите, я вас в чатик соберу и расскажу 1 раз для всех. Тут я распинаться не буду)
+
+В целом, я также поступаю и с остальными комментаторами, которые выражают несогласие или хотят поспорить. Если там уточняющий вопрос - другое дело. Но дополнительно защищать свою позицию и пересказывать пост я не буду. Все уже написано. Я либо ставлю реакцию  с лампочкой (не везде такая есть),  либо вообще ничего.
+
+Чего и вам рекомендую делать. Но это уже кто как хочет.
+… развернуть
+
+Отреагировавшие: Alexander Cherstvov и еще 18
+Alexander Cherstvov и еще 18
+
+11 комментариев
+11 комментариев
+
+•
+
+1 репост
+1 репост
+
+Нравится
+Комментировать
+Поделиться
+Отправить
+
+Eugene Abramenko
+
+ 
+ • 1-й
+
+I turn initiatives into structured, revenue-oriented systems
+
+См. мои услуги
+
+1 нед. • 
+
+Как я обжегся на советах успешных людей
+
+Короткая история: я в свое время верил, что если я послушаю тех, кто "уже че-то добился", то это поможет мне быстрее вырасти, обойти какие-то препятствия, избежать неверных паттернов мышления, чтобы...Стать богатым, конечно же.
+
+Сама по себе идея стать богатым - не плоха. Не буду ее криминализировать. Но путь который я выбрал был ложным. Потому что я попросту не мог использовать те советы совсем никак.
+
+Теперь в текущую реальность. Я знаком с людьми, чьи капиталы превышают несколько десятков миллионов долларов. Советы, которые они дают по-прежнему не доступны мне для использования. 
+
+Они судят со своего угла, многие поднялись благодаря не только своим навыкам, но и удачному вхождению в нужный рынок, и хорошему случаю. Который, они, конечно же, обесценивают. И их текущее мышление - это результат пережитого опыта. А не наоборот.
+Их советы для меня выглядят как совет для трехлетнего ребенка о том как водить автомобиль. Он не сможет водить автомобиль, как ты его не учи. Ну рано еще. И носить отцовские джинсы не сможет, как ты не натягивай.
+
+Ко мне же иногда приходят молодые ребята, которые зарабатывают 60-90 тысяч рублей в месяц и спрашивают что им сделать чтобы вот как я. А у меня ну типо полмульта (грубо, очень грубо, но такой порядок). И я им говорю, что я конечно могу сказать, но мой путь вы не повторите и не надо вам оно сейчас. Потому что если бы ты зарабатывал 300, и хотел бы знать как выйти на 500 - ну там можно было бы поговорить, мои советы были бы применимы. 
+
+Если ты зарбатываешь 80, то тебе нужно сейчас в первую очередь понять как выйти на стабильные 150. И тогда появится понимание для того, чтобы обратиться к тем людям, которые знают как делать 300. 
+
+Не потому что я такой пафосный ублюдок. Вовсе нет, я поделюсь опытом, и бесплатно. Мне нравится общаться с людьми, особенно если они тянутся ко мне. Но я не хочу их разочаровывать, не хочу давать им откровенно вредных советов.
+
+Когда они придут к своим целям, они будут иметь другое мышление чем сейчас, но вовсе не обязательно такое как у тех дядь, что сейчас имеют то, что хотят иметь они.
+… развернуть
+
+24 реакции
+24
+
+3 комментария
+3 комментария
+
+•
+
+1 репост
+1 репост
+
+Нравится
+Комментировать
+Поделиться
+Отправить
+
+Eugene Abramenko
+
+ 
+ • 1-й
+
+I turn initiatives into structured, revenue-oriented systems
+
+См. мои услуги
+
+1 нед. • 
+
+Ненавижу делать слайды, просто ненавижу!
+
+Я помню, что еще будучи менеджером в корпе, в консалтинговом отделе меня это вымораживало. Слайды, слайды, вонючие слайды везде. Блин, я менеждер, которого сначала лет 5 учили управлять звездными империями, потом который еще 10+ лет отпахал поднимая проекты разного уровня сложности. А меня пытаются юзать как слайдоделателя. Взрослого, 33-летнего мужика на тот момент. 
+
+Даже шутка была такая. Павер-поинт-дривен девелопмент. Мы же сами менеджеры из корпов сидели и ржали над этим. 
+
+Я считаю что любая преза не должна состоять более чем из 5-7 слайдов стандартного формата. В корпе мы делали презы на 50-100-150 слайдов. Кому? Нахуя? Больше скажу, по слайдам мои стейкхолдеры пытались оценить качество моей работы и не зря ли я свой хлеб ем. Ну, серьерно?
+
+Шло время. Я делаю слайды только по прям большой необходимости. И вот недавно я получил критику на свои новые слайды. Справедливую, кстати, сказать. Но прочитав и осознав ее, я понял в чем прикол. Прикол не в слайдах, и не в том контенте который написан, и не в той сути, которая изложена.
+
+А в одном простом выводе: слайды никогда никому ничего не продают!
+
+По одной простой причине: если потенциальный заказчик уже открыл слайды, значит ему уже потенциально интересно. А то что делаю я - можно объяснить  в 2 словах "Если есть идея и бюджет, я сделаю так чтобы все работало". Тот, кто находится в этой точке и так поймет о чем речь. Дальше нужно знакомиться и обсуждать формат взаимодействия.
+
+Еще ни разу за свою жизнь при обсуждении конкретики заказчик не хотел слайды. 
+
+Change my mind как говорится
+… развернуть
+
+7 реакций
+7
+
+8 комментариев
+8 комментариев
+
+Нравится
+Комментировать
+Поделиться
+Отправить
+
+Eugene Abramenko
+
+ 
+ • 1-й
+
+I turn initiatives into structured, revenue-oriented systems
+
+См. мои услуги
+
+1 нед. • 
+
+Эфир на тему: Что делать, если вашей карьере пришла пизда
+
+Вводная (перед всем)
+
+Почему Boosty платный и почему это не поменяется.
+
+Почему мне не важны визуал, картинка и подача.
+
+Основная часть
+
+Вы больше не управляете воронкой найма.
+
+Почему я ушёл из продакт-менеджмента.
+
+Как понять, какой тайтл вам подходит — и что делать, если не подходит ни один вообще.
+
+Тайминг 40 минут. 30 минут - мой пиздеж, 10 минут ответы на ваши вопросы. Старт в 14:20 мск
+
+ссылка будет в сообществе. Чтобы вступить: жмем https://lnkd.in/dfVHDhUp
+… развернуть
+
+Цифровые манагеры
+Цифровые манагеры
+
+t.me
+
+2 реакции
+2
+
+1 комментарий
+1 комментарий
+
+Нравится
+Комментировать
+Поделиться
+Отправить
+Показать все
+Опыт работы
+
+Head of product and marketing
+
+SoulPlace Inc. · Полный рабочий день
+
+февр. 2024 г. – настоящее время · 2 г. 2 мес.
+
+Удаленная работа
+
+Built and structured execution for a portfolio of AI-driven digital products (video creation, voice analysis, VPN, automation tools).
+
+Integrated product, growth, and monetization into a single operating system with full financial visibility.
+
+Key focus:
+– Defined ownership structure and execution cadence
+– Implemented unit-economics framework (ARPU, CAC, LTV, ROMI) for decision-making
+– Designed structured experimentation engine (100+ product & pricing experiments)
+– Established prioritization and release rhythm
+– Built and led marketing & B2B sales function
+
+Results:
+– 5+ products launched
+– 3 products reached commercial viability
+– Revenue and profit doubled MoM during peak growth phase
+
+Execution strengths:
+• Monetization architecture
+• Unit-economics discipline
+• AI integration tied to revenue
+• Acquisition & retention system design
+… развернуть
+
+ «Operational Execution», «Monetization Strategy» и еще 4 навыка
+
+Group Product Manager
+
+EPAM Systems · Полный рабочий день
+
+июнь 2021 г. – апр. 2024 г. · 2 г. 11 мес.
+
+Анталья, Турция · Удаленная работа
+
+Led execution and scaling of an internal ML-powered recommendation system used by 100K+ employees across a global outsourcing organization (S&P 500).
+
+The product connected hiring demand, delivery capacity, and staffing speed into one measurable decision system.
+
+Key focus:
+– Structured product ownership across data science, backend, DevOps, QA, and BA
+– Implemented North Star metric framework (activation, search quality, conversion)
+– Aligned product roadmap with staffing economics and delivery efficiency
+– Improved execution cadence and delivery processes (2.5× velocity increase in 3 months)
+– Established self-serve adoption model across multiple regions
+
+Results:
+– Usage doubled YoY
+– Relevance and activation significantly increased
+– Staffing speed improved (metrics under NDA)
+– Roadmap formalized into a 2-year execution plan tied to business goals
+
+Role scope:
+Owned product vision, execution structure, and cross-functional alignment across 5+ countries.
+… развернуть
+
+ «ML», «Strategy» и еще 16 навыков
+
+Head of product and marketing
+
+Neety (pet project) · Предприниматель
+
+сент. 2019 г. – янв. 2021 г. · 1 г. 5 мес.
+
+Москва, Москва, Россия
+
+Built a B2B/B2C staffing platform from concept to MVP stage.
+
+Structured the initiative from zero:
+– Defined target segments and validated user & business problem hypotheses
+– Assembled cross-functional team (FE, BE, DS, UX, CTO, CIO)
+– Designed product vision and operating roadmap
+– Established success metrics and OKR framework
+– Delivered MVP backend and product design
+
+The project was paused at MVP stage pending external funding.
+… развернуть
+
+ «B2B Marketing», «Strategy» и еще 12 навыков
+
+Product Leader
+
+Moneycare · Полный рабочий день
+
+сент. 2018 г. – февр. 2020 г. · 1 г. 6 мес.
+
+Москва, Москва, Россия
+
+Structured product execution across the company during a scaling phase of a fintech credit marketplace.
+
+Focused on connecting product delivery with financial performance.
+
+Key contributions:
+– Reorganized product development process and ownership model
+– Increased delivery velocity 2× and execution transparency 3×
+– Implemented medium- and long-term planning framework
+– Established metric system tied to business performance
+
+Business impact:
+– Reduced credit application completion time by 20%
+– Increased credit turnover, marginality, and overall revenue
+– Improved predictability of product increments and architecture planning
+… развернуть
+
+ «B2B Marketing», «Strategy» и еще 11 навыков
+
+Product Manager
+
+Airpush, Inc
+
+сент. 2017 г. – июнь 2018 г. · 10 мес.
+
+USA
+
+Led market launch and monetization setup for mobile advertising products (ad networks, web push, mobile data monetization).
+
+Focused on structuring partner integrations and aligning product development with revenue logic.
+
+Key contributions:
+– Organized integration process between ad networks and publishers
+– Launched new monetization formats (web push, mobile data product)
+– Implemented P&L visibility and revenue-focused prioritization
+– Improved transparency and internal communication across product and business teams
+– Optimized operational costs without impacting performance
+… развернуть
+
+ «B2B Marketing», «Strategy» и еще 13 навыков
+
+Показать все
+Образование
+
+Высшая Школа Экономики
+
+Diploma, Economics
+
+С 2005 г. по 2010 г.
+
+Лицензии и сертификаты
+
+SAFe 5 Agilist
+
+SAFe by Scaled Agile, Inc.
+
+Дата выдачи: нояб. 2021 г. · Срок действия истекает: нояб. 2022 г.
+
+ИД аккредитации: 37849427-8524
+
+Показать аккредитацию
+
+ICAgile Certified Professional
+
+ICAgile
+
+Дата выдачи: окт. 2017 г.
+
+ИД аккредитации: 118-7775-2b9acc11-24d1-4e3a-a308-c537dc48ab55
+
+Показать аккредитацию
+Навыки
+
+Cross-functional Leadership
+
+Group Product Manager в компании EPAM Systems
+
+Подтвердить
+
+Metrics Design
+
+Group Product Manager в компании EPAM Systems
+
+Подтвердить
+Показать все
+Рекомендации
+Порекомендовать участника Eugene
+Полученные (4)
+Предоставленные (3)
+
+Artem Gendler 
+
+· 2-й
+
+Enterprise AI Product & Experience Lead | Building Agentic Systems for Energy & Banking | $20M+ Revenue Impact | 50+ Enterprise Projects
+
+21 декабря 2023 г., Artem работал(а) с участником Eugene в одной команде
+
+I had the privilege of working with Eugene on fintech projects. His multifaceted skill set encompasses Product Management, People Management, and Digital Marketing.
+
+Eugene excels in product strategy and team leadership, consistently ensuring project success. His digital marketing expertise delivers impressive results.
+
+Eugene's unwavering commitment to both his team and projects is truly commendable. Working with him has been a pleasure, and I'm confident his contributions will continue to shine.
+… развернуть
+
+Denis Sidorov
+
+· 2-й
+
+Founder at SoulPlace
+
+25 октября 2023 г., Denis работал(а) с участником Eugene в одной команде
+
+I've had the pleasure of working closely with Eugene on several projects, and I'm consistently impressed by his remarkable blend of skills and qualities. Eugene possesses exceptional management skills, excels in problem-solving, and thrives in stakeholder interactions.
+
+His product expertise is evident in his ability to craft successful strategies and roadmaps. Eugene's startup mindset, coupled with adaptability and critical thinking, makes him a standout contributor to any project.
+
+Eugene's unique skill set and mindset make him an invaluable asset. His ability to navigate complex challenges and drive projects forward is truly commendable.
+… развернуть
+
+Показать все
+Курсы
+
+Communicology
+
+Связано с: Higher School of Economics
+
+Product Management (FREE)
+
+Языки
+
+English
+
+Профессиональное владение
+
+Russian
+
+Родной язык/второй родной язык
+
+Интересы
+Компании
+Группы
+Рассылки
+Уч. заведения
+
+Lineage
+
+1 488 отслеживающих
+
+Отслеживать
+
+Oracle
+
+11 245 244 отслеживающих
+
+Отслеживать
+Показать все
+Больше профилей для вас
+
+Майя Литвина 🦄 
+
+· 2-й
+
+Помогу найти работу | Founder Кадрового агентства IT and Digital 🔝200+ положительных отзывов | 5500+ закрытых IT вакансий💡Карьерный консультант | IT recruiting, HR consulting, HR manager
+
+Отслеживать
+
+Диана Травкова
+
+· 2-й
+
+📈Founder of the career counseling service Forework 📈
+
+Отслеживать
+
+Denis Sidorov
+
+· 2-й
+
+Founder at SoulPlace
+
+Установить контакт
+
+Max Kulgin
+
+· 2-й
+
+CEO: Mobile & Retail & E-Commerce
+
+Отслеживать
+
+Антон Тарасов
+
+· 1-й
+
+ex-Senior product @ VK | Founder | Product mentor
+
+Отправить сообщение
+Показать все
+Люди, которых вы можете знать
+
+Zarina Zieeva 
+
+· 2-й
+
+Lead Product Manager @ Yandex | Building High-Load Scalable Products | Strategy & High-Growth Platforms
+
+Установить контакт
+
+Эльгиз Гурбанов
+
+· 3-й
+
+Product marketing manager
+
+Установить контакт
+
+Светлана Орфанова
+
+· 2-й
+
+Head of Product (CPO) b2c at @SberHealth
+
+Установить контакт
+
+Ilya Popov
+
+· 3-й
+
+Business Analyst at Sovcombank
+
+Установить контакт
+
+Eduard Khamidullin 
+
+· 2-й
+
+COO @ Yango | Driving Business Growth of Search, AI and AdTech
+
+Установить контакт
+Показать все
+Вам может понравиться
+
+Страницы для вас
+
+Ozon Tech
+
+Технологии, информационные средства и Интернет
+
+46 215 отслеживающих
+
+Valeria и еще 1 контакт работают здесь
+
+Отслеживать
+
+Авито
+
+Технологии, информационные средства и Интернет
+
+65 423 отслеживающих
+
+Elizaveta и еще 15 контактов работают здесь
+
+Отслеживать
+Показать все
+
+О компании
+
+Специальные возможности
+
+Решения для найма
+
+Правила сообщества
+
+Карьера
+
+Решения для маркетинга 
+
+Условия
+
+Рекламные предпочтения
+
+Размещение рекламы
+
+Решения для продаж
+
+Мобильная версия
+
+Для малого бизнеса
+
+Центр безопасности
+
+© LinkedIn Corporation, 2026 г.
+
+Возникли вопросы?
+
+Посетите справочный центр.
+
+Управление настройками уч. записи и конфиденциальности
+
+Перейдите на страницу настроек.
+
+Прозрачность рекомендаций
+
+Узнайте подробнее о рекомендуемом контенте.
+
+Выбрать язык
+
+العربية (арабский)
+বাংলা (бенгали)
+Čeština (чешский)
+Dansk (датский)
+Deutsch (немецкий)
+Ελληνικά (греческий)
+English (английский)
+Español (испанский)
+فارسی (персидский)
+Suomi (финский)
+Français (французский)
+हिंदी (хинди)
+Magyar (венгерский)
+Bahasa Indonesia (индонезийский)
+Italiano (итальянский)
+עברית (иврит)
+日本語 (японский)
+한국어 (корейский)
+मराठी (маратхи)
+Bahasa Malaysia (малайский)
+Nederlands (нидерландский)
+Norsk (норвежский)
+ਪੰਜਾਬੀ (панджаби)
+Polski (польский)
+Português (португальский)
+Română (румынский)
+Русский (Russian)
+Svenska (шведский)
+తెలుగు (телугу)
+ภาษาไทย (тайский)
+Tagalog (тагальский)
+Türkçe (турецкий)
+Українська (украинский)
+Tiếng Việt (вьетнамский)
+简体中文 (китайский (упрощенный))
+正體中文 (китайский (традиционный))

@@ -1,0 +1,7 @@
+2026/03/11-22:41:03.277 49e0 File C:\Project\pacper\browser-profile\Default\Service Worker\Database is locked for recovering successfully
+2026/03/11-22:41:03.281 49e0 Reusing MANIFEST C:\Project\pacper\browser-profile\Default\Service Worker\Database/MANIFEST-000001
+2026/03/11-22:41:03.281 49e0 Recovering log #3
+2026/03/11-22:41:03.282 49e0 Reusing old log C:\Project\pacper\browser-profile\Default\Service Worker\Database/000003.log 
+2026/03/11-23:00:00.867 49e0 Deletion DBImpl for C:\Project\pacper\browser-profile\Default\Service Worker\Database, waiting for background work finished
+2026/03/11-23:00:00.867 49e0 Deletion DBImpl for C:\Project\pacper\browser-profile\Default\Service Worker\Database, background work finished
+2026/03/11-23:00:00.867 49e0 File C:\Project\pacper\browser-profile\Default\Service Worker\Database unlocked successfully

@@ -1,0 +1,6 @@
+2026/03/12-21:12:33.004 2d537 Reusing MANIFEST /Users/ivanignatov/Desktop/pacper/browser-profile/Default/Local Storage/leveldb/MANIFEST-000001
+2026/03/12-21:12:33.007 2d537 Recovering log #24
+2026/03/12-21:12:33.008 2d537 Reusing old log /Users/ivanignatov/Desktop/pacper/browser-profile/Default/Local Storage/leveldb/000024.log 
+2026/03/12-21:50:16.404 2d53a Level-0 table #27: started
+2026/03/12-21:50:16.409 2d53a Level-0 table #27: 27248 bytes OK
+2026/03/12-21:50:16.412 2d53a Delete type=0 #24

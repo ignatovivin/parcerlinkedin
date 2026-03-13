@@ -1,0 +1,199 @@
+1. Evgeniya Kostina
+Title: COO
+Company: Russian Fitness Group, Ltd
+Location: Россия
+LinkedIn: https://www.linkedin.com/in/evgeniya-kostina-06b92671
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; geo_match:russia; linkedin_profile
+
+2. Nikolay Pryanishnikov
+Title: CEO
+Company: Russian Fitness Group, Ltd. (World Class)
+Location: Россия
+LinkedIn: https://www.linkedin.com/in/nikolaypryanishnikov
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; geo_match:russia; linkedin_profile
+
+3. Dmitriy Rudnitski
+Title: Руководитель
+Company: Unknown
+Location: Россия
+LinkedIn: https://www.linkedin.com/in/dmitriy-rudnitski-a2397bb6
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; geo_match:russia; linkedin_profile
+
+4. Richard Phillipps
+Title: CEO
+Company: Roar Fitness
+Location: Русский (Russian)
+LinkedIn: https://www.linkedin.com/in/richard-phillipps-96294950
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; geo_match:russia; linkedin_profile
+
+5. Alexey Katyshev
+Title: CEO
+Company: MyFitlab
+Location: Москва, Москва, Россия
+LinkedIn: https://www.linkedin.com/in/alexey-katyshev-myfitlab
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+6. ILIA Romanov
+Title: General manager
+Company: Crocus Fitness
+Location: Россия
+LinkedIn: https://www.linkedin.com/in/ilia-romanov-14809a122
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+7. Iliyas Issatayev
+Title: Founder
+Company: Invictus Fitness
+Location: Almaty
+LinkedIn: https://www.linkedin.com/in/iliyas-issatayev-49ba2b10
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+8. Ruslan Larbi
+Title: Product Manager
+Company: Unknown
+Location: Россия
+LinkedIn: https://www.linkedin.com/in/rus-lar
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+9. Артём Альмуков
+Title: менеджер
+Company: "Fitness Media" - Единая Рекламная Сеть
+Location: Россия
+LinkedIn: https://www.linkedin.com/in/%D0%B0%D1%80%D1%82%D1%91%D0%BC-%D0%B0%D0%BB%D1%8C%D0%BC%D1%83%D0%BA%D0%BE%D0%B2-35ba0065
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+10. Dmitry Krushkov
+Title: manager
+Company: Sportmaster
+Location: Москва, Москва, Россия
+LinkedIn: https://www.linkedin.com/in/dmitry-krushkov-9b76b943
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+11. Alexey Sokovykh
+Title: manager
+Company: Fitness Production
+Location: Москва, Москва, Россия
+LinkedIn: https://www.linkedin.com/in/alexey-sokovykh-a6a6b524
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+12. Дарья Василец
+Title: Manager
+Company: BTL Professional
+Location: Россия
+LinkedIn: https://www.linkedin.com/in/%D0%B4%D0%B0%D1%80%D1%8C%D1%8F-%D0%B2%D0%B0%D1%81%D0%B8%D0%BB%D0%B5%D1%86-675145b2
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+13. Andrew Minaev
+Title: Manager
+Company: Unknown
+Location: Москва, Москва, Россия
+LinkedIn: https://www.linkedin.com/in/andrew-minaev
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+14. Dmitriy Ivanov
+Title: manager
+Company: "Fitness Media" - Единая Рекламная Сеть
+Location: Санкт-Петербург, Санкт-Петербург, Россия
+LinkedIn: https://www.linkedin.com/in/dmitriy-ivanov-34287360
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+15. Alex Katyshev
+Title: manager
+Company: Dr.Loder
+Location: Москва, Москва, Россия
+LinkedIn: https://www.linkedin.com/in/alex-katyshev-b8766356
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+16. Екатерина Щербинина
+Title: Руководитель
+Company: Black Star Fitness
+Location: Москва, Москва, Россия
+LinkedIn: https://www.linkedin.com/in/%D0%B5%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0-%D1%89%D0%B5%D1%80%D0%B1%D0%B8%D0%BD%D0%B8%D0%BD%D0%B0-12b409204
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+17. Мария Лапоногова
+Title: менеджер
+Company: Индивидуальный предприниматель
+Location: Московская область, Россия
+LinkedIn: https://www.linkedin.com/in/%D0%BC%D0%B0%D1%80%D0%B8%D1%8F-%D0%BB%D0%B0%D0%BF%D0%BE%D0%BD%D0%BE%D0%B3%D0%BE%D0%B2%D0%B0-01377985
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+18. Bukovshin Denis
+Title: Manager
+Company: RFG World Class
+Location: Москва, Москва, Россия
+LinkedIn: https://www.linkedin.com/in/bukovshin-denis-9ba86177
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+19. Marina Nuts
+Title: Manager
+Company: ESK Group
+Location: Россия
+LinkedIn: https://www.linkedin.com/in/eskgroup
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
+
+20. Mikhail Khorkov
+Title: Manager
+Company: Green City
+Location: Москва, Москва, Россия
+LinkedIn: https://www.linkedin.com/in/mikhail-khorkov-41204bb9
+Email: -
+Phone: -
+Degree: Unknown
+Segment Match: role_match; segment_keywords:fitness; linkedin_profile
